@@ -1,37 +1,37 @@
 ---
-title: "2026-11-28"
-date: 2026-11-28
+title: "2026-11-29"
+date: 2026-11-29
 ---
 
-## 2026-11-28
+## 2026-11-29
 
 ### はてブIT（日本市場）
 
-1. [はじめての Lean](https://unaoya.github.io/lean-intro/) (246 users)
-2. [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産…](https://kei-1010.hatenablog.com/entry/2026/11/27/133416) (172 users)
-3. [GMO熊谷氏「ハッカーを丸裸に」 サイバー攻撃の可視化サイト開設](https://www.nikkei.com/article/DGXZQOUC271FH0X21C26A1000000/) (94 users)
-4. [「ロリポップ！レンタルサーバー」の平文パスワード情報などが漏えい。…](https://internet.watch.impress.co.jp/docs/news/2160136.html) (88 users)
-5. [｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と…](https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/) (75 users)
+1. [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産…](https://kei-1010.hatenablog.com/entry/2026/11/27/133416) (781 users)
+2. [人類はまだWin+Shift+Tで画像に表示された文字をOCRでコ…](https://togetter.com/li/2776106) (356 users)
+3. [通勤流出入マップ](https://commuter-inflow-map.idoajob.chatgpt.site/?city=none) (188 users)
+4. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを…](https://www.techno-edge.net/article/2026/11/28/5843.html) (174 users)
+5. [生成AIは知的労働能力を「ドーピング」することはできるが、「定着」…](https://tjo.hatenablog.com/entry/2026/11/28/185602) (164 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【2026年11月版】今僕が実際に課金しているAIサブスクとおすす…](https://www.youtube.com/watch?v=vPngkQV6ZSk) (再生回数不明)
+1. [【2026年11月版】今僕が実際に課金しているAIサブスクとおすす…](https://www.youtube.com/watch?v=vPngkQV6ZSk) (9694回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キオクシア
-2. 半導体
-3. 日経平均
-4. アメリカ
-5. 先物
+1. 破綻
+2. キオクシア
+3. 子供
+4. ポスト
+5. 女性
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (232件)
-2. [ＳＢＩホールディングス(8473)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8473) (42件)
-3. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (40件)
-4. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (34件)
-5. [アドバンテスト(6857)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6857) (29件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (64件)
+2. [フレンドリー(8209)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8209) (45件)
+3. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (21件)
+4. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (18件)
+5. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (15件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
@@ -39,19 +39,19 @@ date: 2026-11-28
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [探究重視の授業と高い進学実績…どう両立を実現？/「5000字論文」…](https://www.youtube.com/watch?v=fTCnYhesd6s) (136回視聴)
-2. [利上げペース早まる？ 物価と賃金の最適な関係は【NIKKEI NE…](https://www.youtube.com/watch?v=uXW_0KYlSQE) (再生回数不明)
-3. [巻き起こるデータセンター論争の再点検！アメリカ中間選挙後のハイテク…](https://www.youtube.com/watch?v=BInZMtWkQt8) (再生回数不明)
-4. [ROE50%＆売上高は1.5倍へ アシックスさらなる成長戦略は？【…](https://www.youtube.com/watch?v=eviTe8zEfmo) (再生回数不明)
-5. [楽天 23時間取引対応を延期 12月予定の米国株【WBS】](https://www.youtube.com/watch?v=IFQr8dDwjZU) (再生回数不明)
+1. [巻き起こるデータセンター論争の再点検！アメリカ中間選挙後のハイテク…](https://www.youtube.com/watch?v=BInZMtWkQt8) (9.1万回視聴)
+2. [楽天 23時間取引対応を延期 12月予定の米国株【WBS】](https://www.youtube.com/watch?v=IFQr8dDwjZU) (5.8万回視聴)
+3. [ROE50%＆売上高は1.5倍へ アシックスさらなる成長戦略は？【…](https://www.youtube.com/watch?v=eviTe8zEfmo) (1.4万回視聴)
+4. [新興政党と連立交渉へ 与党側が過半数届かず【WBS】](https://www.youtube.com/watch?v=qBb248QDZLc) (1.3万回視聴)
+5. [物流倉庫の省人化へ！商品の種類や発注数も複雑な一筋縄ではいかない「…](https://www.youtube.com/watch?v=OAz5MYAj7aA) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [自民「第3子から1000万円給付」提言 少子化対策 来週にも高市総…](https://www.youtube.com/watch?v=FO-CiJVABGc) (889回視聴)
-2. [東京都内の禁止区域で風俗営業か 経営者の男ら3人逮捕(2026年1…](https://www.youtube.com/watch?v=RQAnvR-JOGU) (602回視聴)
-3. [ご機嫌な文鳥さん なのに…突然隣のインコさんに猛攻撃！ 秘めた心の…](https://www.youtube.com/watch?v=Hz3s1TZt0VM) (528回視聴)
-4. [宮城の山中に2遺体 1人は不明の横浜市の高1女子か 誘拐で逮捕した…](https://www.youtube.com/watch?v=JDmsCv3XG8I) (520回視聴)
-5. [コメ価格4割下落で売れ行き倍増 農家には打撃、商談会では慎重に交渉…](https://www.youtube.com/watch?v=QgKebZdxVk4) (296回視聴)
+1. [自民、高齢者定義見直しを提言へ 70歳以上への引き上げ検討 社会保…](https://www.youtube.com/watch?v=1LWql5GQpjE) (949回視聴)
+2. [米空軍の基幹システムにハッカー侵入 情報流出したか不明 ロイター【…](https://www.youtube.com/watch?v=xmqyBCg2Oqo) (821回視聴)
+3. [住宅街に親子クマ 「殺さないで」の意見1000件超 前橋市に電話や…](https://www.youtube.com/watch?v=6rAHaJtY9YM) (704回視聴)
+4. [卵価格が高止まり 年末の需要増でさらなる値上がり懸念 養鶏場コスト…](https://www.youtube.com/watch?v=A7hhnb5jgR0) (431回視聴)
+5. [横浜市でサルの目撃相次ぐ 京急駅黄金町付近や住宅地で 群れから離れ…](https://www.youtube.com/watch?v=MblPY2wTzb4) (再生回数不明)
 
 ---
 
@@ -60,6 +60,7 @@ date: 2026-11-28
 
 #### 2026-11
 
+- [2026-11-29](2026-11-29.html)
 - [2026-11-28](2026-11-28.html)
 - [2026-11-27](2026-11-27.html)
 - [2026-11-26](2026-11-26.html)
