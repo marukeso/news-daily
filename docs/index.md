@@ -1,57 +1,57 @@
 ---
-title: "2026-11-29"
-date: 2026-11-29
+title: "2026-11-30"
+date: 2026-11-30
 ---
 
-## 2026-11-29
+## 2026-11-30
 
 ### はてブIT（日本市場）
 
-1. [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産…](https://kei-1010.hatenablog.com/entry/2026/11/27/133416) (781 users)
-2. [人類はまだWin+Shift+Tで画像に表示された文字をOCRでコ…](https://togetter.com/li/2776106) (356 users)
-3. [通勤流出入マップ](https://commuter-inflow-map.idoajob.chatgpt.site/?city=none) (188 users)
-4. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを…](https://www.techno-edge.net/article/2026/11/28/5843.html) (174 users)
-5. [生成AIは知的労働能力を「ドーピング」することはできるが、「定着」…](https://tjo.hatenablog.com/entry/2026/11/28/185602) (164 users)
+1. [一人の男がMuseに全てかけた結果](https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero) (329 users)
+2. [ソフトウェアファクトリーを構築する Mastra Factory …](https://azukiazusa.dev/blog/mastra-factory-software-factory/) (144 users)
+3. [ソフトウェアファクトリーと信頼](https://tech.every.tv/entry/2026/11/28/090000) (141 users)
+4. [米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び](https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/) (136 users)
+5. [カンファレンスに出てみたい気持ちも失せてきた](https://sizu.me/syakushinineko/posts/mrh17o7z82bd) (130 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【2026年11月版】今僕が実際に課金しているAIサブスクとおすす…](https://www.youtube.com/watch?v=vPngkQV6ZSk) (9694回視聴)
+1. [【Grill開発者の新作】『cookout』を解説！Claude …](https://www.youtube.com/watch?v=nfGLSrkKCbM) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 破綻
-2. キオクシア
-3. 子供
-4. ポスト
-5. 女性
+1. キオクシア
+2. 半導体
+3. キオク
+4. 日経平均
+5. 先物
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (64件)
-2. [フレンドリー(8209)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8209) (45件)
-3. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (21件)
-4. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (18件)
-5. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (15件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (313件)
+2. [フジクラ(5803)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5803) (26件)
+3. [フレンドリー(8209)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8209) (25件)
+4. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (24件)
+5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (22件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【2026/11/28】パランティア・マイクロン・SOFI・アンソ…](https://www.youtube.com/watch?v=_j8WsSJ_oCE) (再生回数不明)
+1. [【2026/11/28】パランティア・マイクロン・SOFI・アンソ…](https://www.youtube.com/watch?v=_j8WsSJ_oCE) (2492回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [巻き起こるデータセンター論争の再点検！アメリカ中間選挙後のハイテク…](https://www.youtube.com/watch?v=BInZMtWkQt8) (9.1万回視聴)
-2. [楽天 23時間取引対応を延期 12月予定の米国株【WBS】](https://www.youtube.com/watch?v=IFQr8dDwjZU) (5.8万回視聴)
-3. [ROE50%＆売上高は1.5倍へ アシックスさらなる成長戦略は？【…](https://www.youtube.com/watch?v=eviTe8zEfmo) (1.4万回視聴)
-4. [新興政党と連立交渉へ 与党側が過半数届かず【WBS】](https://www.youtube.com/watch?v=qBb248QDZLc) (1.3万回視聴)
-5. [物流倉庫の省人化へ！商品の種類や発注数も複雑な一筋縄ではいかない「…](https://www.youtube.com/watch?v=OAz5MYAj7aA) (再生回数不明)
+1. [金価格「歴史的な下落」の背景【日経モープラFT】](https://www.youtube.com/watch?v=i_JoEa7mreY) (再生回数不明)
+2. [テレ東・日経 11月世論調査 高市内閣支持率 2ポイント減の60％…](https://www.youtube.com/watch?v=2rfkKoXWx08) (再生回数不明)
+3. [うなぎ文化の未来を守れ！【田村淳のTaMaRiBa】](https://www.youtube.com/watch?v=kbKj9l2d0do) (再生回数不明)
+4. [“ことばの綾と感情の揺れ”質問記者が冷静に分析！秋篠宮さま61歳誕…](https://www.youtube.com/watch?v=z34pDuvmbmg) (再生回数不明)
+5. [永守氏を訴える…ニデック個人株主の闘い【ガイア もう一つのエピソー…](https://www.youtube.com/watch?v=_0mztQNpNC8) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [自民、高齢者定義見直しを提言へ 70歳以上への引き上げ検討 社会保…](https://www.youtube.com/watch?v=1LWql5GQpjE) (949回視聴)
-2. [米空軍の基幹システムにハッカー侵入 情報流出したか不明 ロイター【…](https://www.youtube.com/watch?v=xmqyBCg2Oqo) (821回視聴)
-3. [住宅街に親子クマ 「殺さないで」の意見1000件超 前橋市に電話や…](https://www.youtube.com/watch?v=6rAHaJtY9YM) (704回視聴)
-4. [卵価格が高止まり 年末の需要増でさらなる値上がり懸念 養鶏場コスト…](https://www.youtube.com/watch?v=A7hhnb5jgR0) (431回視聴)
-5. [横浜市でサルの目撃相次ぐ 京急駅黄金町付近や住宅地で 群れから離れ…](https://www.youtube.com/watch?v=MblPY2wTzb4) (再生回数不明)
+1. [多摩モノレール“一駅割引”来年3月で終了 老朽化で多額の修繕費が必…](https://www.youtube.com/watch?v=5kaY0OxBgSM) (994回視聴)
+2. [東葉高速鉄道“資金枯渇”2年早まる 金利上昇が開業時の巨額債務返済…](https://www.youtube.com/watch?v=y9M_Cb0eFGE) (869回視聴)
+3. [クマから身守る「熊テクター」開発 生地の厚さ4ミリ 引き裂かれない…](https://www.youtube.com/watch?v=QFbPEnIJyoA) (692回視聴)
+4. [「新幹線で町つぶれかねない」 札幌延伸の事業費3兆4130億円で当…](https://www.youtube.com/watch?v=-IVYC4Kcpq4) (554回視聴)
+5. [エヌビディアCEOを米議会が聴取へ 日銀総裁の名古屋での発言に注目…](https://www.youtube.com/watch?v=3eQJiTMLhYc) (407回視聴)
 
 ---
 
@@ -60,6 +60,7 @@ date: 2026-11-29
 
 #### 2026-11
 
+- [2026-11-30](2026-11-30.html)
 - [2026-11-29](2026-11-29.html)
 - [2026-11-28](2026-11-28.html)
 - [2026-11-27](2026-11-27.html)
