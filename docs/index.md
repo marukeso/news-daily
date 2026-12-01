@@ -1,62 +1,66 @@
 ---
-title: "2026-11-30"
-date: 2026-11-30
+title: "2026-12-01"
+date: 2026-12-01
 ---
 
-## 2026-11-30
+## 2026-12-01
 
 ### はてブIT（日本市場）
 
-1. [一人の男がMuseに全てかけた結果](https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero) (329 users)
-2. [ソフトウェアファクトリーを構築する Mastra Factory …](https://azukiazusa.dev/blog/mastra-factory-software-factory/) (144 users)
-3. [ソフトウェアファクトリーと信頼](https://tech.every.tv/entry/2026/11/28/090000) (141 users)
-4. [米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び](https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/) (136 users)
-5. [カンファレンスに出てみたい気持ちも失せてきた](https://sizu.me/syakushinineko/posts/mrh17o7z82bd) (130 users)
+1. [Museの異常な愛情 または私は如何にして心配するのを止めてAIに…](https://lobotomy.hatenadiary.org/entry/2026/12/01/083549) (416 users)
+2. [Googleアカウントがバンされた時に取るべき行動をまとめた「ba…](https://gigazine.net/news/20261201-bannedfromgoogle/) (264 users)
+3. [「目的」って、そんなに重要ですか？](https://blog.tinect.jp/?p=91634) (249 users)
+4. [RSA暗号、破られていませんでした](https://japan.cnet.com/article/35255620/) (222 users)
+5. [AIを使って文章を書く入門](https://cocolog-nifty.hatenablog.com/entry/2026/11/30/162400) (195 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【Grill開発者の新作】『cookout』を解説！Claude …](https://www.youtube.com/watch?v=nfGLSrkKCbM) (再生回数不明)
+1. [【便利Skill】AIエージェントで使える『スライド作成スキル』5…](https://www.youtube.com/watch?v=qOZn8BZs8RQ) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. キオクシア
 2. 半導体
-3. キオク
-4. 日経平均
+3. 日経平均
+4. 優待
 5. 先物
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (313件)
-2. [フジクラ(5803)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5803) (26件)
-3. [フレンドリー(8209)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8209) (25件)
-4. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (24件)
-5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (22件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (325件)
+2. [データセクション(3905)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3905) (85件)
+3. [イビデン(4062)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4062) (80件)
+4. [メドレックス(4586)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4586) (49件)
+5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (44件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【2026/11/28】パランティア・マイクロン・SOFI・アンソ…](https://www.youtube.com/watch?v=_j8WsSJ_oCE) (2492回視聴)
+- 24時間以内の投稿なし
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [金価格「歴史的な下落」の背景【日経モープラFT】](https://www.youtube.com/watch?v=i_JoEa7mreY) (再生回数不明)
-2. [テレ東・日経 11月世論調査 高市内閣支持率 2ポイント減の60％…](https://www.youtube.com/watch?v=2rfkKoXWx08) (再生回数不明)
-3. [うなぎ文化の未来を守れ！【田村淳のTaMaRiBa】](https://www.youtube.com/watch?v=kbKj9l2d0do) (再生回数不明)
-4. [“ことばの綾と感情の揺れ”質問記者が冷静に分析！秋篠宮さま61歳誕…](https://www.youtube.com/watch?v=z34pDuvmbmg) (再生回数不明)
-5. [永守氏を訴える…ニデック個人株主の闘い【ガイア もう一つのエピソー…](https://www.youtube.com/watch?v=_0mztQNpNC8) (再生回数不明)
+1. [定数削減法案が衆院通過](https://www.youtube.com/watch?v=zTg2KlFT5QI) (952回視聴)
+2. [自民 第3子出産で1000万円規模給付検討求める提言 総理に申し入れ](https://www.youtube.com/watch?v=fEN2ZGmg-I0) (427回視聴)
+3. [新語流行語大賞に「りくりゅう」 トップテンには「酷暑日」「AI暴走…](https://www.youtube.com/watch?v=1ZEsW6ptuzU) (251回視聴)
+4. [「書道」無形文化遺産へ](https://www.youtube.com/watch?v=lYZ38BBsloE) (205回視聴)
+5. [成田山新勝寺で初詣に向け重さは200キロの大しめ縄づくり進む](https://www.youtube.com/watch?v=06QOG5UVavs) (120回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [多摩モノレール“一駅割引”来年3月で終了 老朽化で多額の修繕費が必…](https://www.youtube.com/watch?v=5kaY0OxBgSM) (994回視聴)
-2. [東葉高速鉄道“資金枯渇”2年早まる 金利上昇が開業時の巨額債務返済…](https://www.youtube.com/watch?v=y9M_Cb0eFGE) (869回視聴)
-3. [クマから身守る「熊テクター」開発 生地の厚さ4ミリ 引き裂かれない…](https://www.youtube.com/watch?v=QFbPEnIJyoA) (692回視聴)
-4. [「新幹線で町つぶれかねない」 札幌延伸の事業費3兆4130億円で当…](https://www.youtube.com/watch?v=-IVYC4Kcpq4) (554回視聴)
-5. [エヌビディアCEOを米議会が聴取へ 日銀総裁の名古屋での発言に注目…](https://www.youtube.com/watch?v=3eQJiTMLhYc) (407回視聴)
+1. [「速度や性質からAI使用は明らか」英雇用・年金省へのサイバー攻撃で…](https://www.youtube.com/watch?v=EN7NiE7rPx4) (549回視聴)
+2. [味の素冷凍食品 「から揚げ」商品など値上げ【スーパーJチャンネル】…](https://www.youtube.com/watch?v=GpxVcpn30Y0) (390回視聴)
+3. [かぐや姫は富士山に帰った？別れ惜しんだ坂や川の伝承残る富士市【グッ…](https://www.youtube.com/watch?v=GhqCW7qq5ss) (365回視聴)
+4. [【速報】日本の「書道」がユネスコ無形文化遺産登録 中国で開催の政府…](https://www.youtube.com/watch?v=q4U0d40bcoE) (323回視聴)
+5. [鍋から炎 総菜店兼住宅が“全焼” 79歳女性「油が燃えました」【ス…](https://www.youtube.com/watch?v=GSgQCTcTo90) (279回視聴)
 
 ---
 
 ### アーカイブ
 
+
+#### 2026-12
+
+- [2026-12-01](2026-12-01.html)
 
 #### 2026-11
 
