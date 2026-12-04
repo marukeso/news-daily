@@ -7,53 +7,53 @@ date: 2026-12-04
 
 ### はてブIT（日本市場）
 
-1. [「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAI…](https://www.itmedia.co.jp/news/article/2612/03/2000003702/) (172 users)
-2. [プログラマのためのLean 4入門](https://sakurada.github.io/lean-for-programmers/) (171 users)
-3. [生産性を100倍にするために足りないのは狂気である](https://daiksy.hatenablog.jp/entry/2026/12/03/151916) (139 users)
-4. [「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している](https://anond.hatelabo.jp/20261203141652) (113 users)
-5. [お前らが AI と書いた記事がクソつまらん理由。](https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689) (102 users)
+1. [AIエージェントの限界を決めるのは「頼む側の野心」 Claude …](https://www.techno-edge.net/article/2026/12/04/5897.html) (178 users)
+2. [「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電…](https://internet.watch.impress.co.jp/docs/special/2159615.html) (168 users)
+3. [AIの速さにやり方が追いつかなかった失敗から考える、これからのエン…](https://tech.speee.jp/entry/ai-speed-failures-engineer-value) (134 users)
+4. [【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円…](https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html) (115 users)
+5. [世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もか…](https://togetter.com/li/2778513) (109 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【最高】『Gemini 4 Live』を徹底解説！ライブ翻訳モデル…](https://www.youtube.com/watch?v=WVNoaL5lGuI) (9157回視聴)
-2. [【予想外】Googleの『deep](https://www.youtube.com/watch?v=yJm-NQi3kWc) (7777回視聴)
-3. [【遂に参戦】Amazon初のオープンウェイト『Amazon Erg…](https://www.youtube.com/watch?v=LcYT8LDe8k8) (7447回視聴)
+1. [【正直評価】『MiniMax M4』が登場！オープンウェイト最上位…](https://www.youtube.com/watch?v=VDOM4m3UjNo) (257回視聴)
+2. [【最高】『Gemini 4 Live』を徹底解説！ライブ翻訳モデル…](https://www.youtube.com/watch?v=WVNoaL5lGuI) (1万回視聴)
+3. [【予想外】Googleの『deep](https://www.youtube.com/watch?v=yJm-NQi3kWc) (7896回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 半導体
-2. キオクシア
+1. キオクシア
+2. 半導体
 3. ビットコイン
 4. 先物
-5. 日経平均
+5. 雇用統計
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (370件)
-2. [データセクション(3905)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3905) (76件)
-3. [ファーストリテイリング(9983)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9983) (76件)
-4. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (72件)
-5. [メタプラネット(3350)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3350) (71件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (773件)
+2. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (363件)
+3. [メタプラネット(3350)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3350) (112件)
+4. [ソフトバンク(9434)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9434) (105件)
+5. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (92件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [S&P500・オルカン保有者も要注意](https://www.youtube.com/watch?v=wy_ihcy2C2U) (再生回数不明)
+- 24時間以内の投稿なし
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [カシオが腕時計に特化した国内初の直営店を東京・原宿にあすオープン](https://www.youtube.com/watch?v=j5KfqAUUk1E) (66707回視聴)
-2. [グーグルが2兆7000億円でジョージア州にデータセンター新設](https://www.youtube.com/watch?v=qlDDS3i-MN0) (64599回視聴)
-3. [失効免許証を署内で不正に共有 11府県警で確認 神奈川では県内54…](https://www.youtube.com/watch?v=80Ch9ZSTJIU) (49625回視聴)
-4. [維新 基金の抜本的見直し求める提言 余剰資金の国庫返納など](https://www.youtube.com/watch?v=E6uomnIrHYk) (31936回視聴)
-5. [これまでなかった“新しい塗料”！顔料を使わずシリコンで色を作る！？](https://www.youtube.com/watch?v=XxdWks1pazQ) (29804回視聴)
+1. [関文科大臣 大臣就任日当日に政治パーティー開催](https://www.youtube.com/watch?v=k8XkQR1haEw) (997回視聴)
+2. [ルネサスエレクトロニクス シャープの亀山第2工場を買収する方針 買…](https://www.youtube.com/watch?v=bYnmpLRanvY) (975回視聴)
+3. [所在地も社員数も「非公表」 サカナAIの防衛新会社とは？ キーパー…](https://www.youtube.com/watch?v=BoAL75TBiiE) (899回視聴)
+4. [在日米軍 基地外での未明飲酒禁止 今月7日から適用](https://www.youtube.com/watch?v=htil51A4RqM) (746回視聴)
+5. [赤沢経産大臣 クールジャパン機構について「速やかな廃止に向け真摯に…](https://www.youtube.com/watch?v=CdiGmlutMJk) (673回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [米国土安全保障省がロシア政府系テレビ記者を拘束「こじつけで報道妨害…](https://www.youtube.com/watch?v=FYhyqDgF_Yg) (32408回視聴)
-2. [【今田美桜】堀北真希さんの後任に「どうしましょう…」重圧を告白＜芸…](https://www.youtube.com/watch?v=HmV784IjVGQ) (24610回視聴)
-3. [「カー・オブ・ザ・イヤー」に日産「エルグランド」 上位10台のうち…](https://www.youtube.com/watch?v=z246S1Mg_Do) (15267回視聴)
-4. [キーウ中心部にドローン攻撃…大使館にも被害「撤収させる狙い」24人…](https://www.youtube.com/watch?v=hy4PrjdqdLw) (9559回視聴)
-5. [妻の遺体いまだ発見に至らず…勤務先のセメント工場に運んだか 夫を逮…](https://www.youtube.com/watch?v=S1A3S1YQEfw) (8622回視聴)
+1. [【関東の天気】あすも冬晴れ 洗濯はあす！！ 日曜日季節外れの本降り…](https://www.youtube.com/watch?v=pVfIqMlnJXQ) (597回視聴)
+2. [「道の駅」に父親 確保の瞬間 生後6カ月の長女死亡【スーパーJチャ…](https://www.youtube.com/watch?v=lMIqDAVh0Ng) (550回視聴)
+3. [外食支援 30万円上限で補助へ 消費減税率に伴う客足影響【スーパー…](https://www.youtube.com/watch?v=6eiIZFSGmW0) (302回視聴)
+4. [車6台が次々と…多重事故 歩行者3人が巻き込まれる 福岡【スーパー…](https://www.youtube.com/watch?v=WQuRl4dofok) (297回視聴)
+5. [政治資金でメイク代“187万円” 高市総理“就任後”に…【スーパー…](https://www.youtube.com/watch?v=F_Ff7tosIs8) (200回視聴)
 
 ---
 
