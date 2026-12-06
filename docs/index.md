@@ -1,61 +1,61 @@
 ---
-title: "2026-12-05"
-date: 2026-12-05
+title: "2026-12-06"
+date: 2026-12-06
 ---
 
-## 2026-12-05
+## 2026-12-06
 
 ### はてブIT（日本市場）
 
-1. [お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券](https://www.rakuten-sec.co.jp/web/info/info20261204-02.html) (368 users)
-2. [楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ W…](https://www.techno-edge.net/article/2026/12/04/5908.html) (127 users)
-3. [この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わ…](https://zenn.dev/mkj/articles/deaf2850ac7e69) (123 users)
-4. [macOS標準のsshで耐量子暗号が優先されていない件](https://hnw.hatenablog.com/entry/2026/12/04/214758) (121 users)
-5. [ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→…](https://togetter.com/li/2778630) (102 users)
+1. [5.4億円の行政相談システム AI活用1時間で作成できたと問題提起](https://news.tv-asahi.co.jp/news_politics/articles/900205974.html) (318 users)
+2. [秋田の実家は売れなかった。最後は250万円払って引き取ってもらった](https://www.dokarefu.com/entry/jikkajimai_shobun) (251 users)
+3. [「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する](https://tech.speee.jp/entry/collaborative-requirements-definition) (141 users)
+4. [伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふる…](https://note.com/110416/n/n4bd75dd7586b) (118 users)
+5. [M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか…](https://qiita.com/naunari/items/654b8456e41fae0727c7) (118 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【ローカルでこれ驚き】『Qwen4-35B](https://www.youtube.com/watch?v=jCt5og77wcg) (再生回数不明)
-2. [【結論】Ghosttyチームの新作ターミナルアプリ『Rex』が最高…](https://www.youtube.com/watch?v=PbKj4njGZhM) (再生回数不明)
-3. [【正直評価】『MiniMax M4』が登場！オープンウェイト最上位…](https://www.youtube.com/watch?v=VDOM4m3UjNo) (再生回数不明)
-4. [【最高】『Gemini 4 Live』を徹底解説！ライブ翻訳モデル…](https://www.youtube.com/watch?v=WVNoaL5lGuI) (1.1万回視聴)
+1. [【重要知見】『Gemini 4』シリーズの音声/動画入力は本当に強…](https://www.youtube.com/watch?v=Cf-3FoF8jKA) (再生回数不明)
+2. [【ローカルでこれ驚き】『Qwen4-35B](https://www.youtube.com/watch?v=jCt5og77wcg) (6982回視聴)
+3. [【結論】Ghosttyチームの新作ターミナルアプリ『Rex』が最高…](https://www.youtube.com/watch?v=PbKj4njGZhM) (7888回視聴)
+4. [【正直評価】『MiniMax M4』が登場！オープンウェイト最上位…](https://www.youtube.com/watch?v=VDOM4m3UjNo) (3351回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キオクシア
-2. 雇用統計
-3. 半導体
-4. 自社株
-5. ビットコイン
+1. ビットコイン
+2. キオクシア
+3. 通貨
+4. ポスト
+5. 仮想
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (594件)
-2. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (216件)
-3. [メタプラネット(3350)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3350) (100件)
-4. [ソフトバンク(9434)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9434) (64件)
-5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (54件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (76件)
+2. [メタプラネット(3350)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3350) (46件)
+3. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (26件)
+4. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (16件)
+5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (12件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
 1. [【2026/12/05】ソフトウェア株に新たなリスク](https://www.youtube.com/watch?v=lPdN87dfMeU) (再生回数不明)
-2. [【2026/12/04】半導体株は最後の逃げ場か買い場か？トム・リ…](https://www.youtube.com/watch?v=Bw4YOL1rh1g) (799回視聴)
+2. [【2026/12/04】半導体株は最後の逃げ場か買い場か？トム・リ…](https://www.youtube.com/watch?v=Bw4YOL1rh1g) (1130回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [成功確率3万分の1…気の遠くなる「創薬」をどう変える？/インフル、…](https://www.youtube.com/watch?v=jebD16ljCmE) (92回視聴)
-2. [エヌビディア疑惑 決算「シンガポール」消える【NIKKEI NEW…](https://www.youtube.com/watch?v=2HSZcjqTGdA) (再生回数不明)
-3. [意外な投資の種に！？急速に高まるサイバーセキュリティ意識と関連相場…](https://www.youtube.com/watch?v=0FNXDsFgqAM) (再生回数不明)
-4. [ファミマ 地域限定パン発売 各地域の店舗スタッフ考案【WBS】](https://www.youtube.com/watch?v=SfJ-h_sEMz4) (再生回数不明)
-5. [キオクシアHDが自社株買い 最大2.2兆円【WBS】](https://www.youtube.com/watch?v=NuvJYqONKnc) (再生回数不明)
+1. [キオクシアHDが自社株買い 最大2.2兆円【WBS】](https://www.youtube.com/watch?v=NuvJYqONKnc) (12万回視聴)
+2. [エヌビディア疑惑 決算「シンガポール」消える【NIKKEI NEW…](https://www.youtube.com/watch?v=2HSZcjqTGdA) (8.6万回視聴)
+3. [意外な投資の種に！？急速に高まるサイバーセキュリティ意識と関連相場…](https://www.youtube.com/watch?v=0FNXDsFgqAM) (4.4万回視聴)
+4. [楽天証券 顧客への補償検討 不正アクセスで情報流出【WBS】](https://www.youtube.com/watch?v=7JfXhCuOjGo) (3.8万回視聴)
+5. [ファミマ 地域限定パン発売 各地域の店舗スタッフ考案【WBS】](https://www.youtube.com/watch?v=SfJ-h_sEMz4) (1.3万回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [丸亀製麺 クリスマスイブの夜間営業休止 従業員に“温かい時間”環境…](https://www.youtube.com/watch?v=aQdW_fpo-Zo) (692回視聴)
-2. [バスの天井に「脱出口」の設置義務化へ 横転事故で利用【知っておきた…](https://www.youtube.com/watch?v=ohsWG8G2SS4) (641回視聴)
-3. [Suica新キャラ“紫色のうさぎ”に人だかり 企業で広がる「公募」…](https://www.youtube.com/watch?v=pq8FYNdb7pQ) (608回視聴)
-4. [お耳レーダーON！ でも作動するのは“片耳”だけ 省エネモードなウ…](https://www.youtube.com/watch?v=RkI3g2N2nhQ) (494回視聴)
-5. [栃木山林を高齢女性に2000倍価格で売却 ウソ申請で宅建免許取得か…](https://www.youtube.com/watch?v=YtEhtrlohsc) (331回視聴)
+1. [クリスマスケーキ、5年で1000円値上がり 材料以外に包装、人件費…](https://www.youtube.com/watch?v=tBbYtSibPIE) (859回視聴)
+2. [基地外での午前0時から5時の飲酒禁止 在日米軍が7日から 全駐留兵…](https://www.youtube.com/watch?v=A1h0iPG144k) (613回視聴)
+3. [季節外れの陽気 紅葉とクリスマスイルミネーションが共存 カピバラは…](https://www.youtube.com/watch?v=gTQ7SH6yFzA) (412回視聴)
+4. [全国の海の幸集結 お台場“海鮮グルメフェス”盛況 魚高騰で苦境も値…](https://www.youtube.com/watch?v=KhLbXCs5pRU) (232回視聴)
+5. [中国が「軍用人型ロボット」初公開 ヘルメットかぶり地面はう 危険任…](https://www.youtube.com/watch?v=uFjkBtVTrJc) (156回視聴)
 
 ---
 
@@ -64,6 +64,7 @@ date: 2026-12-05
 
 #### 2026-12
 
+- [2026-12-06](2026-12-06.html)
 - [2026-12-05](2026-12-05.html)
 - [2026-12-04](2026-12-04.html)
 - [2026-12-03](2026-12-03.html)
