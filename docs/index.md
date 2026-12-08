@@ -1,59 +1,59 @@
 ---
-title: "2026-12-07"
-date: 2026-12-07
+title: "2026-12-08"
+date: 2026-12-08
 ---
 
-## 2026-12-07
+## 2026-12-08
 
 ### はてブIT（日本市場）
 
-1. [あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「i…](https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299) (586 users)
-2. [ただでさえ強いMuseにimozuruを導入して最高にしよう](https://note.com/seasonedegg/n/n9e159a56c1df) (473 users)
-3. [AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてま…](https://piyolog.hatenadiary.jp/entry/2026/12/06/182337) (183 users)
-4. [暗号技術を知ろう](https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou) (98 users)
-5. [さいきんの文章の書き方や開発方法について](https://nyosegawa.com/posts/recent-writing-and-development/) (64 users)
+1. [「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が…](https://www.itmedia.co.jp/business/articles/2612/08/news039.html) (276 users)
+2. [HashiCorp GitHub リポジトリ群へのソフトウェアサプ…](https://blog.flatt.tech/entry/hashicorp_repo_compromise) (174 users)
+3. [攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻…](https://posfie.com/@nirvana_oppai/p/3Ol2hHw) (118 users)
+4. [GoogleとMozillaが楕円曲線暗号方式「P](https://gigazine.net/news/20261207-google-mozilla-p-256/) (94 users)
+5. [作業を外注するのをやめて、AI に「作りたい状態」を渡そう](https://tech-blog.tabelog.com/entry/advent-calendar-20261208) (84 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【賛否両論】「ハーネスはもう不要」は本当か？モデルが進化しても、ハ…](https://www.youtube.com/watch?v=SDA4y9B8tsQ) (再生回数不明)
-2. [【発想面白い】デザイン思考特化AIの『Juice](https://www.youtube.com/watch?v=StjUBK59VQE) (再生回数不明)
-3. [【重要知見】『Gemini 4』シリーズの音声/動画入力は本当に強…](https://www.youtube.com/watch?v=Cf-3FoF8jKA) (4927回視聴)
+1. [【脱RAG】 なぜ私の「超記憶」は廃れたか？『LLM](https://www.youtube.com/watch?v=2e11E0DQWyM) (再生回数不明)
+2. [【脱AI臭】Claudeの中の人が語る、AIで文章を書くコツは『書…](https://www.youtube.com/watch?v=3lkdvJugMfA) (再生回数不明)
+3. [【賛否両論】「ハーネスはもう不要」は本当か？モデルが進化しても、ハ…](https://www.youtube.com/watch?v=SDA4y9B8tsQ) (7596回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. キオクシア
-2. ビットコイン
-3. 半導体
-4. キオク
-5. 自社株
+2. 半導体
+3. 日経平均
+4. サイバートラスト
+5. 先物
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (350件)
-2. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (53件)
-3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (52件)
-4. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (44件)
-5. [メタプラネット(3350)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3350) (44件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (311件)
+2. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (171件)
+3. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (87件)
+4. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (84件)
+5. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (76件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-- 24時間以内の投稿なし
+1. [【2026/12/08】アンソロピックがOpenAIを逆転｜量子株…](https://www.youtube.com/watch?v=t6a9gmlS300) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [女性誌国内トップ 事業連動で相乗効果【日経モープラFT】](https://www.youtube.com/watch?v=k1bVX7gC3s4) (292回視聴)
-2. [イスラエル最大野党が連立政権樹立へ ネタニヤフ首相は退陣の公算【モ…](https://www.youtube.com/watch?v=S_F7CTE-Zd8) (再生回数不明)
-3. [アララへの不正アクセス 個人情報漏えい 8203万件で確定【モーサ…](https://www.youtube.com/watch?v=GiUvxrOd3oo) (再生回数不明)
-4. [メルセデス･ベンツグループ 週2.5時間の追加労働 労使合意【モー…](https://www.youtube.com/watch?v=54-WSmjPDHc) (再生回数不明)
-5. [暗号技術 ぜい弱性発見 オープンAIとアンソロピック「差し迫った脅…](https://www.youtube.com/watch?v=TqEFpbaTltQ) (再生回数不明)
+1. [障がい者のリハビリ先で窃盗容疑 理学療法士を逮捕 「贅沢をしたくて…](https://www.youtube.com/watch?v=PMkRBZAqYNE) (192回視聴)
+2. [12月8日の天気](https://www.youtube.com/watch?v=N7QTFNsxBjU) (再生回数不明)
+3. [実質GDP 年率0.8％減に下方修正 7－9月の改定値 住宅・輸出…](https://www.youtube.com/watch?v=xPsVhcd517g) (再生回数不明)
+4. [高市首相 世界一パワフルな女性に選出 米誌が発表](https://www.youtube.com/watch?v=n2SfNlf48W8) (再生回数不明)
+5. [中国 人型ロボット兵士を初公開 ほふく前進や爆発物処理も オオカミ…](https://www.youtube.com/watch?v=M27ecubYocY) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [「偉そうなこと言われた」 客が飲食店オーナーの腹刺す 取り押さえた…](https://www.youtube.com/watch?v=5--T5Bu0W28) (996回視聴)
-2. [企業対抗の麻雀大会に36社200人参加 勝負と懇親会でビジネスの輪…](https://www.youtube.com/watch?v=ShOaui8Qbjo) (597回視聴)
-3. [世界最長380m 野生動物専用の横断橋設置 高速での衝突防止 米カ…](https://www.youtube.com/watch?v=0WtCnLJpg9I) (479回視聴)
-4. [鹿児島市に「レベル4土砂災害危険警報」 自治体からの避難情報の確認…](https://www.youtube.com/watch?v=wqnz7BT1cFw) (457回視聴)
-5. [「社長むかつく」 健康器具など会社の備品盗んだ容疑で36歳所長を逮…](https://www.youtube.com/watch?v=TXou4-Tk7UQ) (385回視聴)
+1. [世界遺産・国立西洋美術館でターナー展 主役は“景色を包む光”【グッ…](https://www.youtube.com/watch?v=VljlHqPtakY) (983回視聴)
+2. [【速報】富山交番襲撃事件で元自衛官に死刑判決 強盗殺人罪など 富山…](https://www.youtube.com/watch?v=fUBEdzpVTCI) (946回視聴)
+3. [111億円粉飾決算事件 “AI開発”オルツ前社長に実刑判決(202…](https://www.youtube.com/watch?v=aV2AwbpmmaI) (905回視聴)
+4. [余剰化粧品を困窮女性に クリスマスに向け袋詰め(2026年12月8…](https://www.youtube.com/watch?v=iQuWhJugnt4) (573回視聴)
+5. [10月の家計調査 11カ月連続マイナス 食料減も宿泊料などプラスで…](https://www.youtube.com/watch?v=MFgVeQjQHGY) (343回視聴)
 
 ---
 
@@ -62,6 +62,7 @@ date: 2026-12-07
 
 #### 2026-12
 
+- [2026-12-08](2026-12-08.html)
 - [2026-12-07](2026-12-07.html)
 - [2026-12-06](2026-12-06.html)
 - [2026-12-05](2026-12-05.html)
