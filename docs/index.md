@@ -1,59 +1,60 @@
 ---
-title: "2026-12-09"
-date: 2026-12-09
+title: "2026-12-10"
+date: 2026-12-10
 ---
 
-## 2026-12-09
+## 2026-12-10
 
 ### はてブIT（日本市場）
 
-1. [最近私が知ったMicrosoft Copilotで認知負荷を減らす…](https://qiita.com/yuyanz/items/c6b957ed738457b2057e) (309 users)
-2. [自分のエージェントは，自分で作ってほしい．](https://note.com/ochyai/n/n6dbd84e7de99) (298 users)
-3. [いつでも Gmail から脱出できるようにメールをバックアップして…](https://eng-blog.iij.ad.jp/archives/38324) (136 users)
-4. [いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリ…](https://togetter.com/li/2780511) (88 users)
-5. [AI 駆動開発における継続的品質保証と QA 民主化](https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3) (88 users)
+1. [MuseとLinearで人生の進捗を管理する](https://note.com/nimbus_iii/n/nfb7f426b07f9) (488 users)
+2. [個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1…](https://note.com/bingo10/n/n6ae59c33be8b) (359 users)
+3. [にゃるら氏のDiscord鯖の件](https://anond.hatelabo.jp/20261210013218) (169 users)
+4. [「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC…](https://www.publickey1.jp/blog/26/aisdlc2026.html) (163 users)
+5. [それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域…](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html) (137 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【徹底解説】『Nano Banana 3』登場！画像のレイヤー分割…](https://www.youtube.com/watch?v=kgDUWK9nVYk) (再生回数不明)
-2. [【脱RAG】 なぜ私の「超記憶」は廃れたか？『LLM](https://www.youtube.com/watch?v=2e11E0DQWyM) (1.9万回視聴)
-3. [【脱AI臭】Claudeの中の人が語る、AIで文章を書くコツは『書…](https://www.youtube.com/watch?v=3lkdvJugMfA) (6471回視聴)
+1. [【脳波AI】 Metaから『脳の基盤モデル』が登場！人がタイピング…](https://www.youtube.com/watch?v=0Lmnu52NUiA) (再生回数不明)
+2. [【3万人突破】AIで淘汰されない価値は何か？僕が『AI発信とコミュ…](https://www.youtube.com/watch?v=Tm8iHwKT7Ik) (再生回数不明)
+3. [【必見】Anthropic公式「Claudeの足かせになるハーネス…](https://www.youtube.com/watch?v=jpLiVrn0ApI) (再生回数不明)
+4. [【徹底解説】『Nano Banana 3』登場！画像のレイヤー分割…](https://www.youtube.com/watch?v=kgDUWK9nVYk) (1.6万回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. 半導体
 2. キオクシア
 3. FOMC
-4. 日経平均
-5. 先物
+4. 先物
+5. 日経平均
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (205件)
-2. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (115件)
-3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (105件)
-4. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (89件)
-5. [任天堂(7974)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=7974) (52件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (258件)
+2. [任天堂(7974)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=7974) (105件)
+3. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (84件)
+4. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (73件)
+5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (55件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【2026/12/08】アンソロピックがOpenAIを逆転｜量子株…](https://www.youtube.com/watch?v=t6a9gmlS300) (再生回数不明)
+1. [【2026/12/08】アンソロピックがOpenAIを逆転｜量子株…](https://www.youtube.com/watch?v=t6a9gmlS300) (1900回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [ベッセント財務長官 イラン原油で新たな制裁を発表 経済的圧力を強化へ](https://www.youtube.com/watch?v=JcdnE2gLNP0) (960回視聴)
-2. [ロシア裁判所 北海道新聞記者の拘束不服を棄却](https://www.youtube.com/watch?v=SLDqvf8NXZc) (843回視聴)
-3. [12月9日の天気](https://www.youtube.com/watch?v=DXfvFDXkTlQ) (392回視聴)
-4. [イギリス 16歳未満のSNS禁止へ 2027年5月から実施](https://www.youtube.com/watch?v=cR3j1CdQf7U) (再生回数不明)
-5. [皇后さま 63歳の誕生日 盆栽鑑賞の映像を公開](https://www.youtube.com/watch?v=V1xXwvnDNoM) (再生回数不明)
+1. [スターリンク導入！ジップエアがLCCの常識を変えられた秘密【カンブ…](https://www.youtube.com/watch?v=WMYSMvlelE0) (326回視聴)
+2. [消費税減税法案 総理出席であす審議 立憲民主 採決・緊急上程は保留](https://www.youtube.com/watch?v=-wDPkJ4r-BM) (31回視聴)
+3. [米下院 大統領らによる個別株購入を禁止する法案可決](https://www.youtube.com/watch?v=sPJ9CzL1Vq4) (再生回数不明)
+4. [12月10日の天気](https://www.youtube.com/watch?v=lNeU99LSoYU) (再生回数不明)
+5. [東証 株の取引時間延長を検討へ 国内外から投資家を呼び込める体制構築](https://www.youtube.com/watch?v=EkTQRxwbN90) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [広島 歯科医院で発砲か 2人死亡1人は院長か(2026年12月9日)](https://www.youtube.com/watch?v=N5I_eSWrJ3A) (897回視聴)
-2. [学習塾に全裸で侵入・殺人など10の罪 被告「殺すつもりなかった」埼…](https://www.youtube.com/watch?v=ABcoHJtjX9Q) (887回視聴)
-3. [りくりゅう、M！LKが「変わり羽子板」に 久月が選ぶ“今年の顔”(…](https://www.youtube.com/watch?v=268bu_5WufY) (764回視聴)
-4. [【北大路欣也】70年の俳優人生を振り返る、菊池寛賞受賞！＜芸能動画…](https://www.youtube.com/watch?v=Kj3E3mMFtmU) (637回視聴)
-5. [利用客に因縁つけ恐喝か メンズエステ店の違約金を要求(2026年1…](https://www.youtube.com/watch?v=gNr847m9mtU) (337回視聴)
+1. [今季一番の寒さで“景色一変” 北海道で－22.6℃ 関東も雪 冷え…](https://www.youtube.com/watch?v=MuJSKqpCkFA) (613回視聴)
+2. [スズキ「空飛ぶクルマ」など次世代車の生産 将来の事業の柱に(202…](https://www.youtube.com/watch?v=_t0v1mReHTM) (520回視聴)
+3. [ブランド買取専門店2店舗で窓ガラス割られる 物色されたような形跡 …](https://www.youtube.com/watch?v=jJz1aoXUHQE) (467回視聴)
+4. [【速報】北朝鮮から発射された弾道ミサイルの可能性があるもの すでに…](https://www.youtube.com/watch?v=8jCLU3twXaw) (391回視聴)
+5. [【速報】赤坂ライブハウス殺人未遂事件 元自衛官の男に拘禁刑11年の…](https://www.youtube.com/watch?v=DKeUc9pI01c) (318回視聴)
 
 ---
 
@@ -62,6 +63,7 @@ date: 2026-12-09
 
 #### 2026-12
 
+- [2026-12-10](2026-12-10.html)
 - [2026-12-09](2026-12-09.html)
 - [2026-12-08](2026-12-08.html)
 - [2026-12-07](2026-12-07.html)
