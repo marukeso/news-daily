@@ -1,64 +1,62 @@
 ---
-title: "2026-12-12"
-date: 2026-12-12
+title: "2026-12-13"
+date: 2026-12-13
 ---
 
-## 2026-12-12
+## 2026-12-13
 
 ### はてブIT（日本市場）
 
-1. [OpenAIが「GPT-6.3 Astra」発表-](https://japan.cnet.com/article/35256246/) (151 users)
-2. [グーグル画像生成AI「Nano Banana 3」何でもできそうな…](https://ascii.jp/elem/000/004/460/4460024/) (118 users)
-3. [【異変】マンション地下に突如『データセンター』 水道水が45℃超！…](https://newsdig.tbs.co.jp/articles/-/3150776) (92 users)
-4. [アンソロピック、常時稼働AI「Claude Duet」一般提供 日…](https://www.watch.impress.co.jp/docs/news/2164081.html) (91 users)
-5. [なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いの…](https://zenn.dev/pdfractal/articles/c996862f085b5b) (68 users)
+1. [Claudeの本当の使い方、24,000字で全部書いてみた｜リノビ…](https://note.com/renovia/n/nee1cfee53f07) (242 users)
+2. [電気工事士に逃げたエンジニアの末路](https://anond.hatelabo.jp/20261212230235) (211 users)
+3. [Macのメンテナンスツールを CleanMyMac から Mole…](https://zenn.dev/t_kitamura/articles/d4c770661c2dc0) (132 users)
+4. [社内で毎週30分のAIキャッチアップ会を16回やって、やめた話](https://zenn.dev/port_inc/articles/8dd023387b5d0a) (116 users)
+5. [AI時代の最低限セキュリティ](https://qiita.com/okahirocom/items/eb735c141b6e766996ed) (113 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【ローカルAI】作曲AI『ACE Music V1 Flash』が…](https://www.youtube.com/watch?v=YuxFQP4pQIY) (427回視聴)
-2. [【一線超えた】『GPT](https://www.youtube.com/watch?v=i0ZDsqgJPIg) (再生回数不明)
-3. [【速報】『GPT](https://www.youtube.com/watch?v=8xfmMa-haoY) (再生回数不明)
-4. [【重要論文】『AIがAIを作る速さ』をAnthropicの研究者が…](https://www.youtube.com/watch?v=OM69rCTkUq0) (再生回数不明)
-5. [【嬉しい】Googleの文字起こし専用AI『Gemini Tran…](https://www.youtube.com/watch?v=09KxxKabAKQ) (3765回視聴)
-6. [【遂に1.0】『Hermes Agent』が動かしっぱなしにできる…](https://www.youtube.com/watch?v=P8qCkhDtbfk) (再生回数不明)
-7. [【期待】『Gemini Agent』と『Minis』が発表！目的駆…](https://www.youtube.com/watch?v=zl4mPJ8Y1kQ) (再生回数不明)
+1. [【結論】今最強なのは『GPT](https://www.youtube.com/watch?v=fgfsQQfXyDU) (1回視聴)
+2. [【ローカルAI】作曲AI『ACE Music V1 Flash』が…](https://www.youtube.com/watch?v=YuxFQP4pQIY) (再生回数不明)
+3. [【一線超えた】『GPT](https://www.youtube.com/watch?v=i0ZDsqgJPIg) (2.2万回視聴)
+4. [【速報】『GPT](https://www.youtube.com/watch?v=8xfmMa-haoY) (2.4万回視聴)
+5. [【重要論文】『AIがAIを作る速さ』をAnthropicの研究者が…](https://www.youtube.com/watch?v=OM69rCTkUq0) (7776回視聴)
+6. [【嬉しい】Googleの文字起こし専用AI『Gemini Tran…](https://www.youtube.com/watch?v=09KxxKabAKQ) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 防衛
-2. 半導体
-3. 確認
-4. 原油
-5. 言葉
+1. 確認
+2. 動画
+3. 生活
+4. ポスト
+5. 中国
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (93件)
-2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (40件)
-3. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (35件)
-4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (17件)
-5. [ザインエレクトロニクス(6769)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6769) (17件)
+1. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (28件)
+2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (25件)
+3. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (24件)
+4. [ザインエレクトロニクス(6769)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6769) (18件)
+5. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (17件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【2026/12/11】パランティアの新たな提携｜SEALSQ急騰…](https://www.youtube.com/watch?v=5d4effzRFmA) (再生回数不明)
-2. [【2026/12/10】FOMCで利上げ3回の可能性｜AI期待は小…](https://www.youtube.com/watch?v=Zu3NemNs9E8) (1157回視聴)
+1. [【2026/12/11】パランティアの新たな提携｜SEALSQ急騰…](https://www.youtube.com/watch?v=5d4effzRFmA) (2324回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [夫婦漫才「大助・花子」宮川花子さん死去](https://www.youtube.com/watch?v=vLjL_MKaep4) (929回視聴)
-2. [ロシアが年末年始停戦で「合意」とトランプ氏 ウクライナ大統領も提案…](https://www.youtube.com/watch?v=reD3-dJx1FM) (525回視聴)
-3. [米政府機関の閉鎖は回避へ 上院で予算案通過](https://www.youtube.com/watch?v=JzLY090BA5U) (446回視聴)
-4. [コカイン所持容疑で自称DJ逮捕](https://www.youtube.com/watch?v=EdGjRc0aqYk) (325回視聴)
-5. [82歳が奮闘！ ジーバーFOODおむすびと豚汁の食堂を立て直す秘策…](https://www.youtube.com/watch?v=xu-SUbH8_nU) (277回視聴)
+1. [メルクリウスの扉 セガ「STRANGER THAN HEAVEN」…](https://www.youtube.com/watch?v=GDFAXB-cYxk) (2.7万回視聴)
+2. [木村建次郎教授が“世界初”解決！「波動散乱の逆問題」とは？【いまか…](https://www.youtube.com/watch?v=VXjq2UTofnU) (1.3万回視聴)
+3. [つながる香り #011 柚子（高知県 安芸市）](https://www.youtube.com/watch?v=1SHd10Dqxno) (144回視聴)
+4. [中央銀行と闘うな【モヤモヤサテライト】](https://www.youtube.com/watch?v=ovSJbmXki94) (8回視聴)
+5. [フィジカルAIで物流センターの省人化に挑む日本のユニコーン企業「M…](https://www.youtube.com/watch?v=w2gYzjNzy3g) (4回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [歌手Zeebraさんの次男をコカイン所持容疑などで逮捕 警視庁(2…](https://www.youtube.com/watch?v=C1OlXfaithk) (981回視聴)
-2. [【予告】テレメンタリー Plus＜響け命よ＞7 歳で旅立った兄 葬…](https://www.youtube.com/watch?v=7Fy_bwpOzRc) (888回視聴)
-3. [セルビアの爆薬工場で大規模爆発 少なくとも700人けが 消防士1人…](https://www.youtube.com/watch?v=-TU6PRHiReY) (543回視聴)
-4. [“冬の晴れ間”各地で多く人が… 北日本は寒さ厳しく【スーパーJチャ…](https://www.youtube.com/watch?v=oQakurGPI98) (402回視聴)
-5. [【速報】集合住宅に20代とみられる女性遺体 外傷あり事件か警視庁捜…](https://www.youtube.com/watch?v=1KUsyNrk-uo) (10回視聴)
+1. [高市総理まもなく出発 トランプ大統領と会談模索【スーパーJチャンネ…](https://www.youtube.com/watch?v=Y7ZlIzucQXs) (105回視聴)
+2. [【山下智久】「朝のつらさ」がカギ？本人が明かす“究極のひととき”＜…](https://www.youtube.com/watch?v=z5HRpS_dB8k) (82回視聴)
+3. [トランプ氏 ゼレンスキー氏を声荒らげ非難か 「プーチン氏はG20に…](https://www.youtube.com/watch?v=WujrRlIqLUg) (再生回数不明)
+4. [南京事件89年追悼式典 「新型軍国主義」批判も 大使館は反日感情警…](https://www.youtube.com/watch?v=_FKlGHhmVvo) (再生回数不明)
+5. [データセンター稼働で異変 室温上昇、冷房入れても下がらず 水道から…](https://www.youtube.com/watch?v=gH06DtniLcE) (再生回数不明)
 
 ---
 
@@ -67,6 +65,7 @@ date: 2026-12-12
 
 #### 2026-12
 
+- [2026-12-13](2026-12-13.html)
 - [2026-12-12](2026-12-12.html)
 - [2026-12-11](2026-12-11.html)
 - [2026-12-10](2026-12-10.html)
