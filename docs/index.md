@@ -1,58 +1,59 @@
 ---
-title: "2026-12-14"
-date: 2026-12-14
+title: "2026-12-16"
+date: 2026-12-16
 ---
 
-## 2026-12-14
+## 2026-12-16
 
 ### はてブIT（日本市場）
 
-1. [サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取…](https://www.techno-edge.net/article/2026/12/14/5987.html) (287 users)
-2. [ネットワークエンジニア向けの無料ツール集「確認さん」を作った](https://qiita.com/kakunin_san/items/a720865a5255105cf4ca) (281 users)
-3. [改めて、AI時代はシャカリキに働かされる時代だなと思った](https://blog.tinect.jp/?p=91668) (203 users)
-4. [OpenAI「GPT](https://ascii.jp/elem/000/004/460/4460479/) (193 users)
-5. [【重要】[お名前.com レンタルサーバー] サービスの停止に関す…](https://www.onamae.com/news/article/11706/) (159 users)
+1. [PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いて…](https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8) (415 users)
+2. [IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている](https://anond.hatelabo.jp/20261215161418) (383 users)
+3. [【重要】お客さま情報の漏洩に関するお知らせ](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html) (251 users)
+4. [やっぱり近年のAIバブルはIT業界の中だけで起きていて、その他の業…](https://posfie.com/@mumimushunyu/p/MQq8S0N) (235 users)
+5. [答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと…](https://tech.speee.jp/entry/rethink-the-question) (115 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【結論】今最強なのは『GPT](https://www.youtube.com/watch?v=fgfsQQfXyDU) (1.6万回視聴)
-2. [【ローカルAI】作曲AI『ACE Music V1 Flash』が…](https://www.youtube.com/watch?v=YuxFQP4pQIY) (1万回視聴)
+1. [【徹底解説】ChatGPT新機能『Skydive』は革命！高速な音…](https://www.youtube.com/watch?v=yBtDKj2aCD0) (再生回数不明)
+2. [【中身は別物】DeepSeek V4.1 Flash 1214版 …](https://www.youtube.com/watch?v=IqCQi2sPTdE) (再生回数不明)
+3. [【大激戦】今課金するならどれ？GPTもClaudeもGeminiも…](https://www.youtube.com/watch?v=T5KAgCr9rbQ) (1万回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キオクシア
-2. 半導体
+1. 半導体
+2. キオクシア
 3. 日経平均
-4. 防衛
-5. 消費
+4. オラクル
+5. 信用
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (227件)
-2. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (84件)
-3. [ジーエヌアイグループ(2160)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=2160) (58件)
-4. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (51件)
-5. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (50件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (224件)
+2. [スマートニュース(676A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=676A) (69件)
+3. [Ｂｅｙｏｎｔ(674A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=674A) (63件)
+4. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (61件)
+5. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (57件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【2027年米国株見通し】金融機関10社の予測を比較](https://www.youtube.com/watch?v=teN7nM0D-64) (再生回数不明)
+1. [【2027年米国株見通し】金融機関10社が注目する投資テーマ](https://www.youtube.com/watch?v=qSx95gWOa80) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [広域強盗事件 指示役・渡邉被告に死刑判決 強盗致死罪では異例の判決](https://www.youtube.com/watch?v=968E6wtMLr8) (164回視聴)
-2. [消費税減税関連法「逆転可決」で成立](https://www.youtube.com/watch?v=Ga_zhZ6TNOo) (83回視聴)
-3. [今年の漢字は「嵐」「嵐」活動終了や記録的豪雨・値上げラッシュなどを…](https://www.youtube.com/watch?v=CUBuu3SFV2E) (17回視聴)
-4. [12月14日の天気](https://www.youtube.com/watch?v=-ivgwZ3OVqI) (再生回数不明)
-5. [EU委員長 イスラエルと関係改善に意欲「関係リセットの用意」](https://www.youtube.com/watch?v=iA0kBfDNuOk) (再生回数不明)
+1. [2年で10兆円の財源は「未定」 消費減税が招く？国債増発・金利上昇…](https://www.youtube.com/watch?v=pKcWKzX7nNc) (再生回数不明)
+2. [作家・声優の池澤春菜が本のために建てた新居を披露！年間300冊以上…](https://www.youtube.com/watch?v=B6pnBnId0J8) (再生回数不明)
+3. [トランプ大統領大敗…中間選挙後の世界のリスクや日本への影響は！？【…](https://www.youtube.com/watch?v=c2mLGFChj8M) (再生回数不明)
+4. [AI時代を勝ち抜く新オフィス戦略！【Sponsored】【円卓コン…](https://www.youtube.com/watch?v=1zUw21cI-u0) (再生回数不明)
+5. [カンボジアで臓器移植を有償であっせんした男の初公判「一度も財産上の…](https://www.youtube.com/watch?v=e3c9rvJBvMI) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [神社に放火疑い 警察が防犯カメラの映像を公開 新潟【スーパーJチャ…](https://www.youtube.com/watch?v=CBMLL4csGik) (481回視聴)
-2. [輝くクリスタルガラスのクリスマスツリー 箱根ガラスの森美術館(20…](https://www.youtube.com/watch?v=81FJKd6q0Bs) (378回視聴)
-3. [“私的な訓練”巡り 特別防衛監察 発生から約3カ月で実態調査へ【ス…](https://www.youtube.com/watch?v=7IlBdwDmHjg) (292回視聴)
-4. [定員5人の車に8人 交差点でトラックに衝突 重傷ひき逃げか【スーパ…](https://www.youtube.com/watch?v=fseCESm_8DI) (196回視聴)
-5. [EU委員長 イスラエル新首相と電話会談 「新たな章開く用意ある」関…](https://www.youtube.com/watch?v=tjPMMoRA2XE) (186回視聴)
+1. [陸幕長 純粋な格闘技イベントではない可能性を認識 隊員が「私的な訓…](https://www.youtube.com/watch?v=DwkODIEKboM) (396回視聴)
+2. [秋篠宮ご夫妻がタイに到着 王太后の葬儀に出席へ(2026年12月1…](https://www.youtube.com/watch?v=99Wg6hQaIzk) (291回視聴)
+3. [コーセーに不正アクセス 顔写真3644件漏えい 肌年齢などの解析結…](https://www.youtube.com/watch?v=B0jINK5xrjE) (156回視聴)
+4. [立山町で入湯税調査特別委員会の初会合 町長の責任追及へ(2026年…](https://www.youtube.com/watch?v=uTJHV_sNpDI) (28回視聴)
+5. [私的訓練で隊員死亡 小泉大臣が報告体制に課題と認識(2026年12…](https://www.youtube.com/watch?v=LKGjS4fUdeM) (再生回数不明)
 
 ---
 
@@ -61,6 +62,7 @@ date: 2026-12-14
 
 #### 2026-12
 
+- [2026-12-16](2026-12-16.html)
 - [2026-12-14](2026-12-14.html)
 - [2026-12-13](2026-12-13.html)
 - [2026-12-12](2026-12-12.html)
