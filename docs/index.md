@@ -1,61 +1,62 @@
 ---
-title: "2026-12-18"
-date: 2026-12-18
+title: "2026-12-19"
+date: 2026-12-19
 ---
 
-## 2026-12-18
+## 2026-12-19
 
 ### はてブIT（日本市場）
 
-1. [AI駆動開発実践ガイドブック](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) (339 users)
-2. [AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践…](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79) (336 users)
-3. [Rex というターミナルが最高だった](https://tellme.tokyo/post/2026/12/16/rex/) (152 users)
-4. [⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（202…](https://qiita.com/aktsmm/items/3e3ae684c67fb701a778) (145 users)
-5. [Gmailで外部のメールアドレスを差出人とする機能の終了が撤回](https://k-tai.watch.impress.co.jp/docs/news/2165702.html) (133 users)
+1. [2026年のローカルLLMまとめ](https://nowokay.hatenablog.com/entry/2026/12/18/030822) (258 users)
+2. [1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を](https://ascii.jp/elem/000/004/462/4462158/) (179 users)
+3. [「Yahoo! JAPAN ID」新規登録時のLINEアカウント連…](https://www.itmedia.co.jp/news/article/2612/18/2000004184/) (156 users)
+4. [JR東日本、「えきねっと」への不正アクセスで1万3336人分のJR…](https://internet.watch.impress.co.jp/docs/news/2166125.html) (153 users)
+5. [30分でわかるデータ指向アプリケーションデザイン 第2版](https://xerial.org/slides/2026-12-17-ddia2-in-30min/) (113 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【Anthropic公式】2026年を振り返るClaude Cod…](https://www.youtube.com/watch?v=GCiKPzUmGkM) (再生回数不明)
-2. [【良作】Metaの新動画生成AI『Muse Video 2』を使っ…](https://www.youtube.com/watch?v=qSt9LLhiDyk) (再生回数不明)
-3. [【徹底解説】Googleの『Gemini Live Duplex …](https://www.youtube.com/watch?v=NLcpUe71AzA) (再生回数不明)
-4. [【認知負荷対策】AIの長い報告、まだ全部読んでる？動画・図解・HT…](https://www.youtube.com/watch?v=miJI7u6XiSs) (1.3万回視聴)
-5. [【知らないと損】Google AIプランに毎月付く『Colab』の…](https://www.youtube.com/watch?v=5-NSXKoIsVk) (8121回視聴)
+1. [【徹底解説】『Gemini Helium』が登場！Hydrogen…](https://www.youtube.com/watch?v=rnnB6vs6AL0) (547回視聴)
+2. [【全員やるべき】AIエージェントとの認識ズレを防ぐ定番7選！gri…](https://www.youtube.com/watch?v=fX2WRl7Qxhk) (再生回数不明)
+3. [【本質解説】ChatGPT『Skydive』はなぜ必要か？ただのC…](https://www.youtube.com/watch?v=RsMAie_M2Fk) (再生回数不明)
+4. [【Anthropic公式】2026年を振り返るClaude Cod…](https://www.youtube.com/watch?v=GCiKPzUmGkM) (8344回視聴)
+5. [【良作】Metaの新動画生成AI『Muse Video 2』を使っ…](https://www.youtube.com/watch?v=qSt9LLhiDyk) (5506回視聴)
+6. [【徹底解説】Googleの『Gemini Live Duplex …](https://www.youtube.com/watch?v=NLcpUe71AzA) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. キオクシア
-2. 半導体
-3. マイクロン
-4. 日銀
+2. 日銀
+3. 半導体
+4. マイクロン
 5. GNI
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (312件)
-2. [ジーエヌアイグループ(2160)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=2160) (161件)
-3. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (96件)
-4. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (80件)
-5. [Ｂｅｙｏｎｔ(674A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=674A) (49件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (228件)
+2. [ジーエヌアイグループ(2160)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=2160) (132件)
+3. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (48件)
+4. [シンバイオ製薬(4582)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4582) (45件)
+5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (42件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [JPモルガン下方修正の理由：利上げ終了は本当にプラスか](https://www.youtube.com/watch?v=GSojFnPWZJA) (1304回視聴)
+1. [【2026/12/18】ANT・PLTR・ORCL・ACN｜アンソ…](https://www.youtube.com/watch?v=7N0NwqlKyHI) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [米マイクロン 純利益9倍 AI向けメモリー需要で【モーサテ】](https://www.youtube.com/watch?v=K74_f8p4ryE) (240回視聴)
-2. [欧州EV優遇策に新案 日本製“部品”も対象外【モーサテ】](https://www.youtube.com/watch?v=NrQCsRpm6Kg) (175回視聴)
-3. [パーク24 行政指導は「受け入れ困難」 個人情報の漏えいめぐり【モ…](https://www.youtube.com/watch?v=A54l_rC_gdE) (165回視聴)
-4. [ECB 2会合ぶり利上げ 今年3度目【モーサテ】](https://www.youtube.com/watch?v=pmbEcsd-ANM) (151回視聴)
-5. [AI投資で需要主導型インフレ懸念 シカゴ連銀総裁【モーサテ】](https://www.youtube.com/watch?v=Z0fBqZoojbQ) (66回視聴)
+1. [ガソリン補助金 縮小中止 「175円で据え置く」【WBS】](https://www.youtube.com/watch?v=CyTx_C369Uk) (再生回数不明)
+2. [“1人ユニコーン”目指すラボ AI活用の起業を支援【WBS】](https://www.youtube.com/watch?v=qOcH9pBFZpQ) (再生回数不明)
+3. [2027年度予算を審議中 コソボ元首相 抗議の平手打ち【WBS】](https://www.youtube.com/watch?v=XVJZaU5dRwg) (再生回数不明)
+4. [東京都の4倍弱 ウクライナ制圧 25％拡大【WBS】](https://www.youtube.com/watch?v=EEDffPVqWkI) (再生回数不明)
+5. [トランプ氏「不安ない」 エプスタイン文書 開示成立【WBS】](https://www.youtube.com/watch?v=uIHXEwNdc0M) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [ペルーで大規模土砂崩れ 13人死亡 エルニーニョ現象で全国に非常事…](https://www.youtube.com/watch?v=ZWf6uC4lZ7k) (940回視聴)
-2. [成田空港で一足早いクリスマス 園児らがツリーの飾り付け(2026年…](https://www.youtube.com/watch?v=4F7Ce1IMEO4) (209回視聴)
-3. [国交省 モビリティ新技術の推進会合を開催 企業や分野の壁超え相互活…](https://www.youtube.com/watch?v=1fL4MCAtSNs) (108回視聴)
-4. [英首相「国を立て直す」10年間の国家戦略発表 若者バス運賃無料や公…](https://www.youtube.com/watch?v=EXtRjs00jd4) (61回視聴)
-5. [欧州検察庁 スペイン極右Vox本部捜索 EU予算詐欺などの疑い 総…](https://www.youtube.com/watch?v=SV_tPB-zf_c) (再生回数不明)
+1. [地震に関する災害警戒会議 細野大臣「あくまで冷静に」(2026年1…](https://www.youtube.com/watch?v=oL7evRSWjqg) (790回視聴)
+2. [立憲離党の羽田氏が新党「自由党」を結成 「野党を再編し政権交代を」…](https://www.youtube.com/watch?v=mv_K6Ts4pfY) (616回視聴)
+3. [日銀・植田総裁 引き続き利上げする考え示す 就任後に利上げ7回 「…](https://www.youtube.com/watch?v=maXejGU74cM) (613回視聴)
+4. [テープカットもゲレンデに雪なし… 暖冬で西日本最大級スキー場がオー…](https://www.youtube.com/watch?v=dwQbvxS46DM) (438回視聴)
+5. [高市総理 ガソリン補助金の縮小を見送り 基準価格を175円に据え置…](https://www.youtube.com/watch?v=WMlAeyGj6Ns) (再生回数不明)
 
 ---
 
@@ -64,6 +65,7 @@ date: 2026-12-18
 
 #### 2026-12
 
+- [2026-12-19](2026-12-19.html)
 - [2026-12-18](2026-12-18.html)
 - [2026-12-17](2026-12-17.html)
 - [2026-12-16](2026-12-16.html)
