@@ -1,60 +1,58 @@
 ---
-title: "2026-12-20"
-date: 2026-12-20
+title: "2026-12-21"
+date: 2026-12-21
 ---
 
-## 2026-12-20
+## 2026-12-21
 
 ### はてブIT（日本市場）
 
-1. [「史上最大のコンピューター基盤の刷新」が始まった Anthropi…](https://exawizards.com/column/ai-trend/news-12-19-2026/) (231 users)
-2. [なぜチームで共有したスキル（SKILL.md）は使われないのか](https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/) (210 users)
-3. [Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/) (150 users)
-4. [【Hack】3COINSの「スマホ用サブモニター」を、Mac mi…](https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/) (126 users)
-5. [「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Ast…](https://gadget.phileweb.com/post-140022/) (118 users)
+1. [Authorization: Bearer を書くのをやめて、DP…](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer) (228 users)
+2. [2026 年に読んでよかった本](https://azukiazusa.dev/blog/books-i-liked-in-2026) (191 users)
+3. [三井住友銀行、iPhone版アプリの更新呼びかけ 前日に数百万円の…](https://japan.cnet.com/article/35256666/) (152 users)
+4. [仕様検証に使う形式言語を比較してみた（Z3 / Quint / A…](https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison) (138 users)
+5. [日本語を正しく読む音声合成って何が難しいの？](https://note.com/hyama5/n/n59d13682c031) (113 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【徹底解説】『Gemini Helium』が登場！Hydrogen…](https://www.youtube.com/watch?v=rnnB6vs6AL0) (1.2万回視聴)
-2. [【全員やるべき】AIエージェントとの認識ズレを防ぐ定番7選！gri…](https://www.youtube.com/watch?v=fX2WRl7Qxhk) (6817回視聴)
-3. [【本質解説】ChatGPT『Skydive』はなぜ必要か？ただのC…](https://www.youtube.com/watch?v=RsMAie_M2Fk) (5446回視聴)
+1. [【便利】Claude Codeチームの『Artifacts』活用術…](https://www.youtube.com/watch?v=EtxGKy4LxLM) (再生回数不明)
+2. [【ローカルが一線超えた】Metaの『Muse Glimmer 1.…](https://www.youtube.com/watch?v=fHsa7agwvnk) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 確認
+1. ポスト
 2. 金利
-3. ポスト
-4. 判断
-5. 企業
+3. クリスマス
+4. 確認
+5. キオクシア
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (42件)
-2. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (32件)
-3. [ニデック(6594)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6594) (28件)
-4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (19件)
-5. [ソフトバンク(9434)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9434) (16件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (61件)
+2. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (33件)
+3. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (30件)
+4. [イオン(8267)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8267) (29件)
+5. [三井住友フィナンシャルグループ(8316)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8316) (24件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
 1. [【米国株】パランティア・SOFI・アンソロピック・コアウィーブ](https://www.youtube.com/watch?v=o3ThGFjgaHs) (再生回数不明)
-2. [【2026/12/18】ANT・PLTR・ORCL・ACN｜アンソ…](https://www.youtube.com/watch?v=7N0NwqlKyHI) (1786回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [ガソリン補助金 縮小中止 「175円で据え置く」【WBS】](https://www.youtube.com/watch?v=CyTx_C369Uk) (15万回視聴)
-2. [“1人ユニコーン”目指すラボ AI活用の起業を支援【WBS】](https://www.youtube.com/watch?v=qOcH9pBFZpQ) (1.1万回視聴)
-3. [2027年度予算を審議中 コソボ元首相 抗議の平手打ち【WBS】](https://www.youtube.com/watch?v=XVJZaU5dRwg) (1.1万回視聴)
-4. [伝統料理とおむすびの食堂を佐渡島の観光地に！60歳以上のシニアだけ…](https://www.youtube.com/watch?v=sen_Ak6LxdQ) (再生回数不明)
-5. [年収300万円から脱サラ実現！「増配株」投資家・Rickyの投資術…](https://www.youtube.com/watch?v=G_6k3ECrwa4) (再生回数不明)
+1. [テレ東・日経 12月世論調査 高市内閣支持率 2ポイント減の58％…](https://www.youtube.com/watch?v=yKm50ljwYDQ) (380回視聴)
+2. [データセンター業界②日本企業も商機 巨大クラウドを支える事業者【モ…](https://www.youtube.com/watch?v=r89vjoI7ZD4) (再生回数不明)
+3. [EMPOWERINGキッズプロジェクト【田村淳のTaMaRiBa】](https://www.youtube.com/watch?v=ci91M6iIRxg) (再生回数不明)
+4. [パナソニックHD“株価3倍”の理由は【WBS「トップを直撃」】【テ…](https://www.youtube.com/watch?v=jPItN2E6sf0) (再生回数不明)
+5. [「赤字でも設備投資をやめなかった」約2兆円で買収→時価総額50…](https://www.youtube.com/watch?v=0928AZfhxe4) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [東京・阿佐谷で4軒燃える火事 男性を救助も搬送先で死亡確認(202…](https://www.youtube.com/watch?v=wRw7TopL7yo) (772回視聴)
-2. [「国民の命を守ることに直結」日本の35億ドル追加支援にゼレンスキー…](https://www.youtube.com/watch?v=ciyfyVeW0Dk) (再生回数不明)
-3. [最大震度5強で臨時会合 地震調査委「備えは万全に」(2026年12…](https://www.youtube.com/watch?v=AVuDpt_74PU) (再生回数不明)
-4. [雪予報に鉄道や空の便も影響か 高速道路「予防的通行止め」も(202…](https://www.youtube.com/watch?v=4ZTYZRX2z1g) (再生回数不明)
-5. [東京都心も積雪か 関東甲信で大雪の恐れ(2026年12月20日)](https://www.youtube.com/watch?v=ybqjaoUm_Ro) (再生回数不明)
+1. [「けやき坂イルミネーション」まもなく見納め 25日まで 東京・六本…](https://www.youtube.com/watch?v=aUy9nsAgJYU) (368回視聴)
+2. [雪の影響で転倒するなどし東京と埼玉で計5人けが(2026年12月2…](https://www.youtube.com/watch?v=0Evcq-xZOtw) (252回視聴)
+3. [ウクライナがクリミア橋を攻撃「交通を完全に遮断」 一時停戦を前に攻…](https://www.youtube.com/watch?v=wZdSzf0Pc-E) (97回視聴)
+4. [関西財界代表団として「高市答弁」以降初めて訪中 中国政府要人との面…](https://www.youtube.com/watch?v=mC_9Nn7orW8) (再生回数不明)
+5. [特急列車と軽自動車が衝突 60歳男性死亡 愛媛・JR予讃線(202…](https://www.youtube.com/watch?v=7U9e_vMXLzM) (再生回数不明)
 
 ---
 
@@ -63,6 +61,7 @@ date: 2026-12-20
 
 #### 2026-12
 
+- [2026-12-21](2026-12-21.html)
 - [2026-12-20](2026-12-20.html)
 - [2026-12-19](2026-12-19.html)
 - [2026-12-18](2026-12-18.html)
