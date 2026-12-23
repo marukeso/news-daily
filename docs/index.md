@@ -1,61 +1,62 @@
 ---
-title: "2026-12-22"
-date: 2026-12-22
+title: "2026-12-23"
+date: 2026-12-23
 ---
 
-## 2026-12-22
+## 2026-12-23
 
 ### はてブIT（日本市場）
 
-1. [仕様を知る人がいない、10年以上続くサービスを AI とどう作り直…](https://developers.cyberagent.co.jp/blog/archives/68521/) (195 users)
-2. [Apple Developer Programの年会費で、こんなに…](https://kouki.hatenadiary.com/entry/2026/12/21/082631) (102 users)
-3. [「IQが30違うと会話が成り立たない」は本当か](https://blog.tinect.jp/?p=91686) (85 users)
-4. [「Snipping Tool」に文字入れ機能が追加、共有もより手軽…](https://forest.watch.impress.co.jp/docs/news/2166361.html) (69 users)
-5. [JetBrains、既存IDE製品群の後継となる「JetBrain…](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html) (54 users)
+1. [iPhoneを狙う攻撃ツール「Coruna」「DarkSword」…](https://piyolog.hatenadiary.jp/entry/2026/12/22/182340) (209 users)
+2. [情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降…](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html) (132 users)
+3. [Claude Code・Codex との壁打ちで業務フローを図にし…](https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli) (122 users)
+4. [AIスキル共有サイト「skills.sh」で悪性スキルが大量配布さ…](https://forest.watch.impress.co.jp/docs/news/2167074.html) (111 users)
+5. [「NHK ONE」システムに不正アクセス 1800件余の個人情報漏…](https://news.web.nhk/newsweb/na/nd-20261222de95967) (98 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【AGIか?】OpenAIが『GPT](https://www.youtube.com/watch?v=z3jRXvvW95I) (490回視聴)
-2. [【感動】『Claude Opus 5.6 & Sonnet 5.6…](https://www.youtube.com/watch?v=aJXLy8mu2gI) (再生回数不明)
-3. [【今話題】開発の手順と検証を強化する『pstack』を徹底解説！1…](https://www.youtube.com/watch?v=46GgOBeVHko) (再生回数不明)
-4. [【便利】Claude Codeチームの『Artifacts』活用術…](https://www.youtube.com/watch?v=EtxGKy4LxLM) (7074回視聴)
-5. [【ローカルが一線超えた】Metaの『Muse Glimmer 1.…](https://www.youtube.com/watch?v=fHsa7agwvnk) (2.3万回視聴)
+1. [【価格破壊】『Kimi K3.2 Flash』が登場！DeepSe…](https://www.youtube.com/watch?v=D-7pb8dgn0s) (再生回数不明)
+2. [【公式直伝】『Claude Opus 5.6』で変わったクセと使い…](https://www.youtube.com/watch?v=yvpqZ4IVRhY) (再生回数不明)
+3. [【歴代最高】『Claude Opus 5.6 と Sonnet5.…](https://www.youtube.com/watch?v=mkt3UkAwKYw) (再生回数不明)
+4. [【AGIか?】OpenAIが『GPT](https://www.youtube.com/watch?v=z3jRXvvW95I) (再生回数不明)
+5. [【感動】『Claude Opus 5.6 & Sonnet 5.6…](https://www.youtube.com/watch?v=aJXLy8mu2gI) (再生回数不明)
+6. [【今話題】開発の手順と検証を強化する『pstack』を徹底解説！1…](https://www.youtube.com/watch?v=46GgOBeVHko) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キオクシア
-2. 半導体
-3. 防衛
+1. 半導体
+2. キオクシア
+3. 規制
 4. 日経平均
-5. ウインテスト
+5. クリスマス
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (230件)
-2. [ウインテスト(6721)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6721) (110件)
-3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (90件)
-4. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (60件)
-5. [ハーモニック・ドライブ・システムズ(6324)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6324) (52件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (255件)
+2. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (82件)
+3. [ビーエイブル(604A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=604A) (51件)
+4. [アストロスケールホールディングス(186A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=186A) (50件)
+5. [ウインテスト(6721)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6721) (47件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-- 24時間以内の投稿なし
+1. [【米国株】ダン・アイブス氏が選ぶ2027年のAI有望5銘柄](https://www.youtube.com/watch?v=HonBPwjdctU) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [2027年 株式相場10の大胆予測【日経モープラFT】](https://www.youtube.com/watch?v=b4r3WaI08yA) (710回視聴)
-2. [ユーロ圏消費者心理が改善 長期平均は下回る【モーサテ】](https://www.youtube.com/watch?v=DWijxLHtwFU) (再生回数不明)
-3. [独VWで1月からストライキ 経営再建に向け打撃【モーサテ】](https://www.youtube.com/watch?v=kn16sy8W65c) (再生回数不明)
-4. [アマゾンが方針転換 買い物支援で外部AIと初提携【モーサテ】](https://www.youtube.com/watch?v=wORQ1lvfDGg) (再生回数不明)
-5. [米オープンAI 社内向けモデル 一部提供へ【モーサテ】](https://www.youtube.com/watch?v=GE2IXOsSsiA) (再生回数不明)
+1. [AIブームで地球は「水破産」 克服法は【日経モープラFT】](https://www.youtube.com/watch?v=B27brwA7jcg) (再生回数不明)
+2. [イランが米軍関連基地を攻撃 中東の緊張高まる【モーサテ】](https://www.youtube.com/watch?v=U_BjP49t890) (再生回数不明)
+3. [米消費者信頼感 大幅に悪化 中間選挙後の反動も【モーサテ】](https://www.youtube.com/watch?v=gu6dQ3Vxkoc) (再生回数不明)
+4. [S&P エヌビディア格下げ フアン氏ガバナンス強化強調【モーサテ】](https://www.youtube.com/watch?v=eGdBaTfLol8) (再生回数不明)
+5. [インテル 中国で大型受注か 総額3兆円超【モーサテ】](https://www.youtube.com/watch?v=q-1P4swRV2Y) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [関東甲信で積雪 人の転倒や車のスリップ相次ぐ 長野では足止めの10…](https://www.youtube.com/watch?v=4MRYNTlEchE) (650回視聴)
-2. [「勤務間インターバル」努力義務だが導入企業は1割未満 義務化し実効…](https://www.youtube.com/watch?v=N9zCX2i0xA4) (503回視聴)
-3. [「私的訓練」報道が出てから高市総理に報告 発生以降何度も幹部と面会…](https://www.youtube.com/watch?v=6Wt4y3tpvZw) (483回視聴)
-4. [ハムスター55匹殺した県立高校職員に拘禁刑1年6カ月 「動物の生命…](https://www.youtube.com/watch?v=rXAO7xz6nDI) (351回視聴)
-5. [仙台東署で収容者が留置場の居室の外へ 「手間を省きたい」不完全な施…](https://www.youtube.com/watch?v=X4mIWnfQ-8s) (214回視聴)
+1. [葉物野菜の価格が二極化 レタスとキャベツは値下がり ハクサイは高止…](https://www.youtube.com/watch?v=dwUTMuo83Es) (再生回数不明)
+2. [村山総理の盧溝橋視察 政府内に慎重論 1995年の外交文書 公開(…](https://www.youtube.com/watch?v=qbuI4j4bMnw) (再生回数不明)
+3. [ハワイ出張中のゴルフ問題で県議2人辞職 金銭授受疑惑後の辞職は計4…](https://www.youtube.com/watch?v=83D7GeAek8M) (再生回数不明)
+4. [「車体がガタガタと」京成線・押上駅と京成曳舟駅間で列車が脱線 5人…](https://www.youtube.com/watch?v=Y8qeH_Z5VKw) (再生回数不明)
+5. [ダイハツが100％モーター走行の軽自動車を来春発売へ 給油1回で8…](https://www.youtube.com/watch?v=4Mz7-dwz_5E) (再生回数不明)
 
 ---
 
@@ -64,6 +65,7 @@ date: 2026-12-22
 
 #### 2026-12
 
+- [2026-12-23](2026-12-23.html)
 - [2026-12-22](2026-12-22.html)
 - [2026-12-21](2026-12-21.html)
 - [2026-12-20](2026-12-20.html)
