@@ -1,61 +1,58 @@
 ---
-title: "2026-12-24"
-date: 2026-12-24
+title: "2026-12-25"
+date: 2026-12-25
 ---
 
-## 2026-12-24
+## 2026-12-25
 
 ### はてブIT（日本市場）
 
-1. [GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。…](https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset) (273 users)
-2. [急成長の「Muse」、気になるマネタイズは後回し。Metaが語った…](https://pc.watch.impress.co.jp/docs/news/2167342.html) (235 users)
-3. [インフラエンジニアのためのCloudflare入門](https://blogs.networld.co.jp/entry/2026/12/22/162514) (194 users)
-4. [セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報…](https://engineers.ntt-west.co.jp/entry/2026/12/23/093000) (98 users)
-5. [Playwright の E2E テストの整備を通して気づいた、ハ…](https://tech-blog.optim.co.jp/entry/2026/12/23/100000) (98 users)
+1. [iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その…](https://k-tai.watch.impress.co.jp/docs/news/2167704.html) (324 users)
+2. [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4) (222 users)
+3. [AIによってやる気をなくしてしまったエンジニアの生き残り戦略](https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/) (217 users)
+4. [お知らせ 【重要】BEKKOAME/INTERNET サービス提供…](https://www.bekkoame.jp/support/oshirase_20261223.html) (144 users)
+5. [3Dモデリングの用語と手法](https://kotokata.makery.co.jp/modeling) (118 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【総まとめ】2026年12月 AI環境はどう変わった？重要トレンド…](https://www.youtube.com/watch?v=cxZYI06t3Ls) (再生回数不明)
-2. [【価格破壊】『Kimi K3.2 Flash』が登場！DeepSe…](https://www.youtube.com/watch?v=D-7pb8dgn0s) (4595回視聴)
-3. [【公式直伝】『Claude Opus 5.6』で変わったクセと使い…](https://www.youtube.com/watch?v=yvpqZ4IVRhY) (1万回視聴)
-4. [【歴代最高】『Claude Opus 5.6 と Sonnet5.…](https://www.youtube.com/watch?v=mkt3UkAwKYw) (1.7万回視聴)
-5. [【AGIか?】OpenAIが『GPT](https://www.youtube.com/watch?v=z3jRXvvW95I) (8212回視聴)
+1. [【必見】Claude Codeの生みの親Borisによる最新の使い…](https://www.youtube.com/watch?v=zESVYYUm_OM) (再生回数不明)
+2. [【総まとめ】2026年12月 AI環境はどう変わった？重要トレンド…](https://www.youtube.com/watch?v=cxZYI06t3Ls) (7649回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キオクシア
-2. 半導体
-3. クリスマス
-4. オンコリス
-5. 日産
+1. クリスマス
+2. キオクシア
+3. 半導体
+4. サンタ
+5. オンコリス
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (209件)
-2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (134件)
-3. [日産自動車(7201)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=7201) (72件)
-4. [ユニテックフーズ(711A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=711A) (49件)
-5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (47件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (217件)
+2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (155件)
+3. [ハーモニック・ドライブ・システムズ(6324)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6324) (84件)
+4. [ウインテスト(6721)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6721) (73件)
+5. [日産自動車(7201)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=7201) (67件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【米国株】ダン・アイブス氏が選ぶ2027年のAI有望5銘柄](https://www.youtube.com/watch?v=HonBPwjdctU) (3123回視聴)
+1. [【米国株 12/24】なぜ今、テクノロジー株を買いたいと思えないのか](https://www.youtube.com/watch?v=eJg3lUscbgI) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [予算案 過去最大の151兆円 新規国債は39兆5000億円【モーサ…](https://www.youtube.com/watch?v=IaRFeatWxTI) (829回視聴)
-2. [「宇宙水道局」ってなんだ？ 衛星データで問題解決【日経モープラFT】](https://www.youtube.com/watch?v=TYk8Qeg1us0) (253回視聴)
-3. [米中貿易休戦 延長で合意 27年7月まで【モーサテ】](https://www.youtube.com/watch?v=fwckwq79uwM) (再生回数不明)
-4. [楽天証券を集団提訴 情報漏えい被害を訴え【モーサテ】](https://www.youtube.com/watch?v=Hx-IEenNKqQ) (再生回数不明)
-5. [中国がレアアース輸出管理強化か 米半導体法案に対抗【モーサテ】](https://www.youtube.com/watch?v=OJ-9hd2hOmY) (再生回数不明)
+1. [年末エコノミスト懇親会 政権の経済･財政政策 意見交換【モーサテ】](https://www.youtube.com/watch?v=7Pl50wvavF0) (250回視聴)
+2. [「責任ある積極財政」元年 予算案を直前点検【日経モープラFT】](https://www.youtube.com/watch?v=MkET1q6mzNQ) (184回視聴)
+3. [露 日本企業幹部ら16人入国禁止 無人機開発企業の社長ら【モーサテ】](https://www.youtube.com/watch?v=cpcB5tLtICE) (再生回数不明)
+4. [京成押上線 25･26日にも再開へ 脱線車両の撤去作業続く【モーサ…](https://www.youtube.com/watch?v=QRf73k6vrrI) (再生回数不明)
+5. [米トランプ大統領 キューバ政権転覆へ軍事作戦検討か【モーサテ】](https://www.youtube.com/watch?v=hipwh7EzikQ) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [ロシア・フィギュアのザギトワ選手が競技引退 「日本でのイベント参加…](https://www.youtube.com/watch?v=1Zp0t7wkj0A) (834回視聴)
-2. [名古屋で1.2億円強奪 催涙スプレー噴射か、車で逃走 2日連続で時…](https://www.youtube.com/watch?v=WFa6viCG2vU) (290回視聴)
-3. [“不老不死”ベニクラゲ 117年ぶりの新種を世界初公開 新江ノ島水…](https://www.youtube.com/watch?v=6P0wlRRPreE) (266回視聴)
-4. [来年度予算案151.7兆円で過去最高 新規国債発行39.5兆円【知…](https://www.youtube.com/watch?v=E959M-lBPss) (228回視聴)
-5. [共同通信が34歳記者を懲戒解雇 神戸市職員に対する暴力行為 総務局…](https://www.youtube.com/watch?v=IrAeXDvK9NY) (169回視聴)
+1. [日本相撲協会、行司を懲戒解雇 仮払金を“ボートレース”に 退職金の…](https://www.youtube.com/watch?v=5eT93oHa-Fs) (604回視聴)
+2. [ギリシャの学校跡発掘で巨大モザイク 大王や哲学者ら歩いたか【知って…](https://www.youtube.com/watch?v=rumPIB0BJlE) (416回視聴)
+3. [1人当たり名目GDPはOECD中23位 G7最低…円安影響【知って…](https://www.youtube.com/watch?v=J9rKvSEap3s) (400回視聴)
+4. [沖縄 PFAS汚染水を住民ら180万人摂取か 「基地関連」米報告書…](https://www.youtube.com/watch?v=1b2_Xkorato) (282回視聴)
+5. [「サンタが地球回る旅へ出発」米軍・加軍が“追跡作戦”の特別任務【知…](https://www.youtube.com/watch?v=zX5ebIn8VVc) (244回視聴)
 
 ---
 
@@ -64,6 +61,7 @@ date: 2026-12-24
 
 #### 2026-12
 
+- [2026-12-25](2026-12-25.html)
 - [2026-12-24](2026-12-24.html)
 - [2026-12-23](2026-12-23.html)
 - [2026-12-22](2026-12-22.html)
