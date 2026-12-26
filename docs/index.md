@@ -1,38 +1,37 @@
 ---
-title: "2026-12-25"
-date: 2026-12-25
+title: "2026-12-26"
+date: 2026-12-26
 ---
 
-## 2026-12-25
+## 2026-12-26
 
 ### はてブIT（日本市場）
 
-1. [iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その…](https://k-tai.watch.impress.co.jp/docs/news/2167704.html) (324 users)
-2. [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4) (222 users)
-3. [AIによってやる気をなくしてしまったエンジニアの生き残り戦略](https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/) (217 users)
-4. [お知らせ 【重要】BEKKOAME/INTERNET サービス提供…](https://www.bekkoame.jp/support/oshirase_20261223.html) (144 users)
-5. [3Dモデリングの用語と手法](https://kotokata.makery.co.jp/modeling) (118 users)
+1. [マイナポータル不正アクセス 約30万人分 情報漏えいか](https://news.web.nhk/newsweb/na/nd-20261225de97443) (614 users)
+2. [Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？](https://note.com/mul73/n/n08ef10fec121) (229 users)
+3. [【緊急・重要】緊急セキュリティ対応による「Google Authe…](https://www.rakuten-wallet.co.jp/news/2026/122404/) (195 users)
+4. [無料日本語IME「Exner日本語入力」がリリース、AIが直前の入…](https://forest.watch.impress.co.jp/docs/news/2168153.html) (113 users)
+5. [6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなっ…](https://note.com/min10green/n/nb10d9584369b) (89 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【必見】Claude Codeの生みの親Borisによる最新の使い…](https://www.youtube.com/watch?v=zESVYYUm_OM) (再生回数不明)
-2. [【総まとめ】2026年12月 AI環境はどう変わった？重要トレンド…](https://www.youtube.com/watch?v=cxZYI06t3Ls) (7649回視聴)
+1. [【必見】Claude Codeの生みの親Borisによる最新の使い…](https://www.youtube.com/watch?v=zESVYYUm_OM) (1.5万回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. クリスマス
-2. キオクシア
-3. 半導体
-4. サンタ
-5. オンコリス
+2. オンコリス
+3. キオクシア
+4. 半導体
+5. レアアース
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (217件)
-2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (155件)
-3. [ハーモニック・ドライブ・システムズ(6324)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6324) (84件)
-4. [ウインテスト(6721)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6721) (73件)
-5. [日産自動車(7201)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=7201) (67件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (177件)
+2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (177件)
+3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (113件)
+4. [メドレックス(4586)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4586) (81件)
+5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (74件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
@@ -40,19 +39,19 @@ date: 2026-12-25
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [年末エコノミスト懇親会 政権の経済･財政政策 意見交換【モーサテ】](https://www.youtube.com/watch?v=7Pl50wvavF0) (250回視聴)
-2. [「責任ある積極財政」元年 予算案を直前点検【日経モープラFT】](https://www.youtube.com/watch?v=MkET1q6mzNQ) (184回視聴)
-3. [露 日本企業幹部ら16人入国禁止 無人機開発企業の社長ら【モーサテ】](https://www.youtube.com/watch?v=cpcB5tLtICE) (再生回数不明)
-4. [京成押上線 25･26日にも再開へ 脱線車両の撤去作業続く【モーサ…](https://www.youtube.com/watch?v=QRf73k6vrrI) (再生回数不明)
-5. [米トランプ大統領 キューバ政権転覆へ軍事作戦検討か【モーサテ】](https://www.youtube.com/watch?v=hipwh7EzikQ) (再生回数不明)
+1. [１週間ニュースまとめ 【2026年12月21～25日】 ロシアとウ…](https://www.youtube.com/watch?v=Wa9sCiNKBVk) (再生回数不明)
+2. [スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛される…](https://www.youtube.com/watch?v=MWHilPLWcyQ) (再生回数不明)
+3. [「思いやり予算」日本負担分 5年間で最大1.6兆円で日米合意 過去…](https://www.youtube.com/watch?v=hwpGcOOb1Bk) (再生回数不明)
+4. [日経平均株価「6万1000円の壁」をサンタは突破できる？クリスマス…](https://www.youtube.com/watch?v=OTrkzZ4Qjcw) (再生回数不明)
+5. [レコードジャケット1000点超 時代を彩った音楽を“見る”展覧会](https://www.youtube.com/watch?v=LTIHNOS2dWo) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [日本相撲協会、行司を懲戒解雇 仮払金を“ボートレース”に 退職金の…](https://www.youtube.com/watch?v=5eT93oHa-Fs) (604回視聴)
-2. [ギリシャの学校跡発掘で巨大モザイク 大王や哲学者ら歩いたか【知って…](https://www.youtube.com/watch?v=rumPIB0BJlE) (416回視聴)
-3. [1人当たり名目GDPはOECD中23位 G7最低…円安影響【知って…](https://www.youtube.com/watch?v=J9rKvSEap3s) (400回視聴)
-4. [沖縄 PFAS汚染水を住民ら180万人摂取か 「基地関連」米報告書…](https://www.youtube.com/watch?v=1b2_Xkorato) (282回視聴)
-5. [「サンタが地球回る旅へ出発」米軍・加軍が“追跡作戦”の特別任務【知…](https://www.youtube.com/watch?v=zX5ebIn8VVc) (244回視聴)
+1. [巨額赤字のジャングリア沖縄 巻き返しへ“時間との戦い” 1カ月徹底…](https://www.youtube.com/watch?v=9u3XfklRHu8) (990回視聴)
+2. [上皇ご夫妻、新年一般参賀の出席見合わせ 宮内庁、高齢と体調を配慮【…](https://www.youtube.com/watch?v=MkjjE6HTWaQ) (196回視聴)
+3. [医療機器めぐる“贈収賄” 元福島県立医大の医師ら起訴(2026年1…](https://www.youtube.com/watch?v=bKKoenegNSw) (再生回数不明)
+4. [“万博EVバス”廃棄へ 費用1億円 大阪メトロが自社負担(2026…](https://www.youtube.com/watch?v=K7ufahDCM9A) (再生回数不明)
+5. [京成電鉄運転再開できず “脱線”の線路は都が維持・管理(2026年…](https://www.youtube.com/watch?v=UBk8p5redJk) (再生回数不明)
 
 ---
 
@@ -61,6 +60,7 @@ date: 2026-12-25
 
 #### 2026-12
 
+- [2026-12-26](2026-12-26.html)
 - [2026-12-25](2026-12-25.html)
 - [2026-12-24](2026-12-24.html)
 - [2026-12-23](2026-12-23.html)
