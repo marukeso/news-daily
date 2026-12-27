@@ -1,57 +1,57 @@
 ---
-title: "2026-12-26"
-date: 2026-12-26
+title: "2026-12-27"
+date: 2026-12-27
 ---
 
-## 2026-12-26
+## 2026-12-27
 
 ### はてブIT（日本市場）
 
-1. [マイナポータル不正アクセス 約30万人分 情報漏えいか](https://news.web.nhk/newsweb/na/nd-20261225de97443) (614 users)
-2. [Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？](https://note.com/mul73/n/n08ef10fec121) (229 users)
-3. [【緊急・重要】緊急セキュリティ対応による「Google Authe…](https://www.rakuten-wallet.co.jp/news/2026/122404/) (195 users)
-4. [無料日本語IME「Exner日本語入力」がリリース、AIが直前の入…](https://forest.watch.impress.co.jp/docs/news/2168153.html) (113 users)
-5. [6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなっ…](https://note.com/min10green/n/nb10d9584369b) (89 users)
+1. [ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無…](https://forbesjapan.com/articles/detail/109990) (426 users)
+2. [デジタル庁デザインシステムを Claude に渡したら、色を名前で…](https://zenn.dev/gixo/articles/ai-digital-design-system) (275 users)
+3. [さよならローカルCLI、Claude Projectsへようこそ](https://zenn.dev/karamage/articles/0ef44d8437e7b7) (162 users)
+4. [Meta Muse Gadgets｜ESP32やRaspberry…](https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai) (134 users)
+5. [Claude Projectがアップデートされたので、改めて入門し…](https://zenn.dev/gemcook/articles/claude-projects-intro) (130 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【必見】Claude Codeの生みの親Borisによる最新の使い…](https://www.youtube.com/watch?v=zESVYYUm_OM) (1.5万回視聴)
+- 24時間以内の投稿なし
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. クリスマス
-2. オンコリス
-3. キオクシア
-4. 半導体
-5. レアアース
+1. 動画
+2. クリスマス
+3. 確認
+4. 有馬
+5. 2026
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (177件)
-2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (177件)
-3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (113件)
-4. [メドレックス(4586)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4586) (81件)
-5. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (74件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (35件)
+2. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (29件)
+3. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (27件)
+4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (16件)
+5. [ホープ(6195)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6195) (13件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【米国株 12/24】なぜ今、テクノロジー株を買いたいと思えないのか](https://www.youtube.com/watch?v=eJg3lUscbgI) (再生回数不明)
+- 24時間以内の投稿なし
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [１週間ニュースまとめ 【2026年12月21～25日】 ロシアとウ…](https://www.youtube.com/watch?v=Wa9sCiNKBVk) (再生回数不明)
-2. [スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛される…](https://www.youtube.com/watch?v=MWHilPLWcyQ) (再生回数不明)
-3. [「思いやり予算」日本負担分 5年間で最大1.6兆円で日米合意 過去…](https://www.youtube.com/watch?v=hwpGcOOb1Bk) (再生回数不明)
-4. [日経平均株価「6万1000円の壁」をサンタは突破できる？クリスマス…](https://www.youtube.com/watch?v=OTrkzZ4Qjcw) (再生回数不明)
-5. [レコードジャケット1000点超 時代を彩った音楽を“見る”展覧会](https://www.youtube.com/watch?v=LTIHNOS2dWo) (再生回数不明)
+1. [スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛される…](https://www.youtube.com/watch?v=MWHilPLWcyQ) (36万回視聴)
+2. [１週間ニュースまとめ 【2026年12月21～25日】 ロシアとウ…](https://www.youtube.com/watch?v=Wa9sCiNKBVk) (1.9万回視聴)
+3. [ジャングリア沖縄 開業1年･･･SNS大炎上からの反転攻勢と知られ…](https://www.youtube.com/watch?v=1X5YajMqVQ8) (再生回数不明)
+4. [「今度こそワクチン敗戦国にはなりたくない」国産ペニシリン復活に挑む…](https://www.youtube.com/watch?v=Zy4uCkl8GWg) (再生回数不明)
+5. [京成押上線 全線で運転再開 脱線事故から3日ぶり](https://www.youtube.com/watch?v=nP8_Lc2twgs) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [巨額赤字のジャングリア沖縄 巻き返しへ“時間との戦い” 1カ月徹底…](https://www.youtube.com/watch?v=9u3XfklRHu8) (990回視聴)
-2. [上皇ご夫妻、新年一般参賀の出席見合わせ 宮内庁、高齢と体調を配慮【…](https://www.youtube.com/watch?v=MkjjE6HTWaQ) (196回視聴)
-3. [医療機器めぐる“贈収賄” 元福島県立医大の医師ら起訴(2026年1…](https://www.youtube.com/watch?v=bKKoenegNSw) (再生回数不明)
-4. [“万博EVバス”廃棄へ 費用1億円 大阪メトロが自社負担(2026…](https://www.youtube.com/watch?v=K7ufahDCM9A) (再生回数不明)
-5. [京成電鉄運転再開できず “脱線”の線路は都が維持・管理(2026年…](https://www.youtube.com/watch?v=UBk8p5redJk) (再生回数不明)
+1. [【速報】東京都心 今シーズン初の冬日 強烈寒波影響(2026年12…](https://www.youtube.com/watch?v=u6xbLq6PWxg) (再生回数不明)
+2. [3歳男児が死亡 側溝で見つかる 雪遊び中に行方不明 新潟・湯沢町(…](https://www.youtube.com/watch?v=riBX5dIiaMg) (再生回数不明)
+3. [空の便 大雪で欠航相次ぐ 帰省ラッシュに打撃(2026年12月27…](https://www.youtube.com/watch?v=nV5wQIgTohU) (再生回数不明)
+4. [大雪の影響 新千歳空港アクセスのJR運休相次ぐ 到着便の一時受け入…](https://www.youtube.com/watch?v=WnqPIYeU-zI) (再生回数不明)
+5. [強烈寒波 積雪急増の恐れ 大規模な交通障害に警戒(2026年12月…](https://www.youtube.com/watch?v=p480mYSpTxU) (再生回数不明)
 
 ---
 
@@ -60,6 +60,7 @@ date: 2026-12-26
 
 #### 2026-12
 
+- [2026-12-27](2026-12-27.html)
 - [2026-12-26](2026-12-26.html)
 - [2026-12-25](2026-12-25.html)
 - [2026-12-24](2026-12-24.html)
