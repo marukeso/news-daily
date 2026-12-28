@@ -1,57 +1,58 @@
 ---
-title: "2026-12-27"
-date: 2026-12-27
+title: "2026-12-28"
+date: 2026-12-28
 ---
 
-## 2026-12-27
+## 2026-12-28
 
 ### はてブIT（日本市場）
 
-1. [ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無…](https://forbesjapan.com/articles/detail/109990) (426 users)
-2. [デジタル庁デザインシステムを Claude に渡したら、色を名前で…](https://zenn.dev/gixo/articles/ai-digital-design-system) (275 users)
-3. [さよならローカルCLI、Claude Projectsへようこそ](https://zenn.dev/karamage/articles/0ef44d8437e7b7) (162 users)
-4. [Meta Muse Gadgets｜ESP32やRaspberry…](https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai) (134 users)
-5. [Claude Projectがアップデートされたので、改めて入門し…](https://zenn.dev/gemcook/articles/claude-projects-intro) (130 users)
+1. [僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ](https://note.com/shu_yamaguchi/n/n8af5bcd56855) (494 users)
+2. [「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」…](https://togetter.com/li/2790548) (332 users)
+3. [DFDガイドライン](https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html) (202 users)
+4. [デザイナーとエンジニアは筋トレをしなさい](https://zenn.dev/appleworld/articles/53a1b755ef810c) (171 users)
+5. [ping はもう setuid されていないし、raw socke…](https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264) (154 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-- 24時間以内の投稿なし
+1. [【2026年ベストバイ】AI系インフルエンサーな僕が買ってよかった…](https://www.youtube.com/watch?v=O4gYq9N5s4U) (再生回数不明)
+2. [【ガチ有益】無料の音声認識AI『Haas-ja](https://www.youtube.com/watch?v=beFx6vPcGbQ) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 動画
-2. クリスマス
-3. 確認
-4. 有馬
-5. 2026
+1. 有馬
+2. 記念
+3. 2026
+4. デカキン
+5. 半導体
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (35件)
-2. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (29件)
-3. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (27件)
-4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (16件)
-5. [ホープ(6195)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=6195) (13件)
+1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (40件)
+2. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (37件)
+3. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (29件)
+4. [フレンドリー(8209)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8209) (16件)
+5. [イオン(8267)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8267) (15件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-- 24時間以内の投稿なし
+1. [【米国株 12/27】アナリストの推奨と最新評価](https://www.youtube.com/watch?v=WiAEKAu96Mk) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛される…](https://www.youtube.com/watch?v=MWHilPLWcyQ) (36万回視聴)
-2. [１週間ニュースまとめ 【2026年12月21～25日】 ロシアとウ…](https://www.youtube.com/watch?v=Wa9sCiNKBVk) (1.9万回視聴)
-3. [ジャングリア沖縄 開業1年･･･SNS大炎上からの反転攻勢と知られ…](https://www.youtube.com/watch?v=1X5YajMqVQ8) (再生回数不明)
-4. [「今度こそワクチン敗戦国にはなりたくない」国産ペニシリン復活に挑む…](https://www.youtube.com/watch?v=Zy4uCkl8GWg) (再生回数不明)
-5. [京成押上線 全線で運転再開 脱線事故から3日ぶり](https://www.youtube.com/watch?v=nP8_Lc2twgs) (再生回数不明)
+1. [江津で出張収録！ギャル＆ラッパー＆レスラー襲来！？【田村淳のTaM…](https://www.youtube.com/watch?v=ruEECbL143I) (再生回数不明)
+2. [東京スカイツリーを設計！日本最大の建築家集団“日建設計”【2026…](https://www.youtube.com/watch?v=snZZdvE-Z0w) (再生回数不明)
+3. [“メガバンクとは違う”成長戦略「金融とくらしが融合」 りそな…](https://www.youtube.com/watch?v=ZRi27fl7LRQ) (再生回数不明)
+4. [中間選挙後のアメリカ株は大きく動く！？年末に向けた株価は…【堀古英…](https://www.youtube.com/watch?v=doZDJk9cEUg) (再生回数不明)
+5. [ナイジェリア配給に殺到20人死亡](https://www.youtube.com/watch?v=uvWwGwsc4pk) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [【速報】東京都心 今シーズン初の冬日 強烈寒波影響(2026年12…](https://www.youtube.com/watch?v=u6xbLq6PWxg) (再生回数不明)
-2. [3歳男児が死亡 側溝で見つかる 雪遊び中に行方不明 新潟・湯沢町(…](https://www.youtube.com/watch?v=riBX5dIiaMg) (再生回数不明)
-3. [空の便 大雪で欠航相次ぐ 帰省ラッシュに打撃(2026年12月27…](https://www.youtube.com/watch?v=nV5wQIgTohU) (再生回数不明)
-4. [大雪の影響 新千歳空港アクセスのJR運休相次ぐ 到着便の一時受け入…](https://www.youtube.com/watch?v=WnqPIYeU-zI) (再生回数不明)
-5. [強烈寒波 積雪急増の恐れ 大規模な交通障害に警戒(2026年12月…](https://www.youtube.com/watch?v=p480mYSpTxU) (再生回数不明)
+1. [イラン「IAEAの査察は保留」核施設の安全など保証されるまで イラ…](https://www.youtube.com/watch?v=QadfTLa4C1I) (再生回数不明)
+2. [お年玉「現金手渡し」が最多 予算も過去最高2万6671円(2026…](https://www.youtube.com/watch?v=odpCSPu_Yss) (再生回数不明)
+3. [宮崎県知事選 東国原さん16年ぶりに返り咲き 「どげんかせんといか…](https://www.youtube.com/watch?v=rZyE3e0R9IA) (再生回数不明)
+4. [側溝で3歳男児死亡 横浜の幼児施設で緊急説明会 保護者「ありえない…](https://www.youtube.com/watch?v=kDV85h0wMGA) (再生回数不明)
+5. [セルビア大統領選挙 開票作業進む 大学教授ら3人が立候補 学生勢力…](https://www.youtube.com/watch?v=z4DaOm0Pi1A) (再生回数不明)
 
 ---
 
@@ -60,6 +61,7 @@ date: 2026-12-27
 
 #### 2026-12
 
+- [2026-12-28](2026-12-28.html)
 - [2026-12-27](2026-12-27.html)
 - [2026-12-26](2026-12-26.html)
 - [2026-12-25](2026-12-25.html)
