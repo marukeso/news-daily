@@ -1,59 +1,58 @@
 ---
-title: "2026-12-29"
-date: 2026-12-29
+title: "2026-12-30"
+date: 2026-12-30
 ---
 
-## 2026-12-29
+## 2026-12-30
 
 ### はてブIT（日本市場）
 
-1. [これから10年で人類が全勝しなければならないAI時代の7つの戦い](https://note.com/takahiroanno/n/n3e38ba985fbb) (677 users)
-2. [デザインシステム・ガイドライン集 2026](https://zenn.dev/15/articles/1899635124a266) (290 users)
-3. [みんな何かを作っているけど、誰も何も使っていない【個人開発】](https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&#x26;utm_medium=twitter&#x26;utm_source=buffer) (223 users)
-4. [中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファ…](https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/) (120 users)
-5. [自作 IME に切り替えた](https://voluntas.ghost.io/jisaku-ime/) (117 users)
+1. [自分専用 IME は良いぞという話](https://nyaruru.hatenablog.com/entry/2026/12/28/181923) (160 users)
+2. [pstackを導入するとClaude Codeのワークフローはどう…](https://blog.lai.so/pstack/) (139 users)
+3. [みんなの買ってよかったもの 2026](https://minnano-best-buy-2026.yusuke.run/) (123 users)
+4. [Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBI…](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/) (121 users)
+5. [「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作…](https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html) (86 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【結論構成】ハーネス選定・Opus 5.6・GPT](https://www.youtube.com/watch?v=TeC63geixAU) (再生回数不明)
-2. [【2026年ベストバイ】AI系インフルエンサーな僕が買ってよかった…](https://www.youtube.com/watch?v=O4gYq9N5s4U) (6630回視聴)
-3. [【ガチ有益】無料の音声認識AI『Haas-ja](https://www.youtube.com/watch?v=beFx6vPcGbQ) (1.5万回視聴)
+1. [【2027年予想】これからAIはどうなる？AgentOSやA2A、…](https://www.youtube.com/watch?v=UyVjXd1kYks) (再生回数不明)
+2. [【結論構成】ハーネス選定・Opus 5.6・GPT](https://www.youtube.com/watch?v=TeC63geixAU) (1万回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. キューバ
-2. 攻撃
-3. オンコリス
-4. トランプ
-5. 半導体
+1. 大納会
+2. オンコリス
+3. 半導体
+4. 日経平均
+5. 攻撃
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (256件)
-2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (150件)
-3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (73件)
-4. [ソフトバンクグループ(9984)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9984) (42件)
-5. [ユビキタスＡＩ(3858)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=3858) (35件)
+1. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (164件)
+2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (89件)
+3. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (65件)
+4. [アクリート(4395)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4395) (55件)
+5. [フジクラ(5803)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5803) (49件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【米国株】アナリストの推奨と最新評価](https://www.youtube.com/watch?v=WiAEKAu96Mk) (1997回視聴)
+- 24時間以内の投稿なし
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [江津で出張収録！ギャル＆ラッパー＆レスラー襲来！？【田村淳のTaM…](https://www.youtube.com/watch?v=ruEECbL143I) (9851回視聴)
-2. [【平成6年生まれ組】中央大学附属高等学校の卒業生の今に迫る！【配信…](https://www.youtube.com/watch?v=77hVzcoiIC0) (176回視聴)
-3. [つながる香り～人と地域を紡ぐ～](https://www.youtube.com/watch?v=-keoetOJlVk) (再生回数不明)
-4. [「ドンキ流」で3期連続赤字のスーパーは復活するか？オリンピック再生…](https://www.youtube.com/watch?v=qg6w3sRf0Bo) (再生回数不明)
-5. [「日産」巨額赤字からの攻勢 「新型車」で巻き返せ！イヴァン社長の改…](https://www.youtube.com/watch?v=l_uIgEYJ-I8) (再生回数不明)
+1. [来年の外国訪問は？愛子さまシンガポール訪問とも関係…佳子さま32歳…](https://www.youtube.com/watch?v=cqXjeR-uE9s) (5.4万回視聴)
+2. [「ドンキ流」で3期連続赤字のスーパーは復活するか？オリンピック再生…](https://www.youtube.com/watch?v=qg6w3sRf0Bo) (5万回視聴)
+3. [「日産」巨額赤字からの攻勢 「新型車」で巻き返せ！イヴァン社長の改…](https://www.youtube.com/watch?v=l_uIgEYJ-I8) (2.6万回視聴)
+4. [緊急生会議！経済羅針盤2027 投資に役立つ2時間スペシャル](https://www.youtube.com/watch?v=6V6z6VR5ZA4) (1.4万回視聴)
+5. [緊急生会議！経済羅針盤2027 延長戦](https://www.youtube.com/watch?v=B7Sf0a-Yeuw) (1.2万回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [3歳児死亡スキーキャンプ 保護者説明会の音声入手 「安全と判断、理…](https://www.youtube.com/watch?v=V5iDTXGEZmI) (976回視聴)
-2. [キューバに滞在の日本人 全員の安全確認 外務省(2026年12月2…](https://www.youtube.com/watch?v=9SSHiwCCNXQ) (942回視聴)
-3. [来年1月～3月の値上げは今年の3倍 消費減税前の1月・2月に集中(…](https://www.youtube.com/watch?v=VVLGHN_q8jM) (530回視聴)
-4. [「待ちに待った日が来た」亡命キューバ人から歓喜の声(2026年12…](https://www.youtube.com/watch?v=_FdBk3XnY-k) (486回視聴)
-5. [「二死満塁」「併殺」など使用しない方針決定 宮城県高野連「暴言減少…](https://www.youtube.com/watch?v=CWcYypjtfQQ) (413回視聴)
+1. [金総書記が演説 トランプ氏に「今も良い感情」 米国と「関係改善の余…](https://www.youtube.com/watch?v=DWFbnudJbIg) (468回視聴)
+2. [秋田市議を酒気帯び運転の疑いで逮捕 会合帰り追突 同席者「普段通り…](https://www.youtube.com/watch?v=aJRceIHnA4o) (376回視聴)
+3. [金地金5キロ1億円相当を匿名で市に寄付 新潟・五泉 入札で売却し事…](https://www.youtube.com/watch?v=AnWCxPbq0bU) (339回視聴)
+4. [渋谷年越しイベント、7年連続中止 駅前「ハチ公像」周辺封鎖 夜間の…](https://www.youtube.com/watch?v=eOTpyJT62dI) (327回視聴)
+5. [イクラ不足 北海道産より大粒のアラスカ産が好評 老舗「来年は主力商…](https://www.youtube.com/watch?v=Fti_Jt4kouI) (248回視聴)
 
 ---
 
@@ -62,6 +61,7 @@ date: 2026-12-29
 
 #### 2026-12
 
+- [2026-12-30](2026-12-30.html)
 - [2026-12-29](2026-12-29.html)
 - [2026-12-28](2026-12-28.html)
 - [2026-12-27](2026-12-27.html)
