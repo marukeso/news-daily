@@ -1,64 +1,67 @@
 ---
-title: "2026-12-31"
-date: 2026-12-31
+title: "2027-01-01"
+date: 2027-01-01
 ---
 
-## 2026-12-31
+## 2027-01-01
 
 ### はてブIT（日本市場）
 
-1. [海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界は…](https://www.itmedia.co.jp/news/article/2612/30/2000004475/) (272 users)
-2. [私の AGENTS.md を紹介します](https://qiita.com/magicant/items/bff8b34fe1d9093b020e) (225 users)
-3. [2026 年の Web を振り返る](https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html) (117 users)
-4. [Mac を買い替えたときのメモ 2026](https://onishi.hatenablog.com/entry/2026/12/30/075137) (105 users)
-5. [FFT のアルゴリズムを数学的に改善した話](https://zenn.dev/genf740/articles/ef51af57052140) (81 users)
+1. [GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/) (231 users)
+2. [はてなスターランキング2026](https://www.yutorism.jp/entry/HatenaStarRanking2026) (191 users)
+3. [2027年からエンジニアは不要になるので、ビジネスサイドに移動する…](https://note.com/teba_eleven/n/n33d4e23ac125) (164 users)
+4. [2026年 俺が愛した本たち 非技術書編](https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145) (141 users)
+5. [Claude Codeを取り上げられたので、M365 Copilo…](https://qiita.com/_nambu_/items/eeb2adb746e14eff8271) (128 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【2026年AI総まとめ】この1年はハーネスとFable、Comp…](https://www.youtube.com/watch?v=Gr4Vkuq4XKc) (再生回数不明)
-2. [【2027年予想】これからAIはどうなる？AgentOSやA2A、…](https://www.youtube.com/watch?v=UyVjXd1kYks) (7002回視聴)
+1. [【2026年AI総まとめ】この1年はハーネスとFable、Comp…](https://www.youtube.com/watch?v=Gr4Vkuq4XKc) (4482回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 大納会
-2. 2026
-3. キオクシア
-4. 半導体
-5. 2027
+1. 2027
+2. 年越し
+3. 2026
+4. 紅白
+5. お迎え
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (245件)
-2. [サイバートラスト(4498)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4498) (118件)
-3. [アクリート(4395)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4395) (70件)
-4. [オンコリスバイオファーマ(4588)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4588) (51件)
-5. [ＮＴＴ(9432)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=9432) (42件)
+1. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (34件)
+2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (32件)
+3. [クレディセゾン(8253)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8253) (25件)
+4. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (13件)
+5. [ジーエヌアイグループ(2160)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=2160) (11件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
 1. [【米国株 12/31】アンソロピックのClaudeが予測する202…](https://www.youtube.com/watch?v=R6Lo2U_dAto) (再生回数不明)
-2. [【米国株 12/30】量子コンピュータ関連株は本格反発？IONQと…](https://www.youtube.com/watch?v=wIUNTNtK0pk) (960回視聴)
+2. [【米国株】IONQ・RGTI量子株の反発と半導体リスク](https://www.youtube.com/watch?v=wIUNTNtK0pk) (1484回視聴)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [異常事態続くニデックの誤算…カリスマ経営者はなぜ境界を超えた？【ガ…](https://www.youtube.com/watch?v=cWwCHtuyjNE) (27万回視聴)
-2. [【佐藤優×池上彰】進化する生成AIはどうなる？佐藤優が考える「20…](https://www.youtube.com/watch?v=iz6v2WgKVDY) (7.8万回視聴)
-3. [2027年マーケット先読み！金利と為替の行方は？](https://www.youtube.com/watch?v=rkyl240R3Wk) (6.1万回視聴)
-4. [年間利益1200万円！92歳の現役投資家に聞く 資産1億円達成の投…](https://www.youtube.com/watch?v=_pgV0vnhfzM) (3.3万回視聴)
-5. [「もしAIブームが崩壊したら…」ジリアン・テット氏の2027年予想](https://www.youtube.com/watch?v=H7VOv3nNHYc) (2.9万回視聴)
+1. [サラリーマン社長が一社員だった頃の涙と後悔/Meiji Seika…](https://www.youtube.com/watch?v=sSOExOIbUNI) (2.6万回視聴)
+2. [新成人110万人 少子化続く](https://www.youtube.com/watch?v=lwZ9A4aL8cA) (再生回数不明)
+3. [トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か](https://www.youtube.com/watch?v=TYDm-2Fv-pQ) (再生回数不明)
+4. [キューバの無人機「米本土へ到達不可能」とCIA分析か](https://www.youtube.com/watch?v=rfhf67ufia4) (再生回数不明)
+5. [警報級の大雪に注意](https://www.youtube.com/watch?v=f4hw4N5IRMc) (再生回数不明)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [サイバー攻撃による情報漏洩8億7490万件 去年の18倍に激増 9…](https://www.youtube.com/watch?v=Oz_LvuzLZQE) (439回視聴)
-2. [カカオに頼らない代替チョコ人気 市場拡大10％ コボウやコーヒー豆…](https://www.youtube.com/watch?v=Lg7j56ZXjhI) (418回視聴)
-3. [水揚げランク異変 1位は30年ぶり鳥取・境港 不漁で北海道・釧路は…](https://www.youtube.com/watch?v=5vHpw_VHtgI) (387回視聴)
-4. [立て直す強さ光る 藤井聡太六冠、今年は全タイトル防衛 女流棋士が分…](https://www.youtube.com/watch?v=bUUzpvgbmAw) (376回視聴)
-5. [サイバー攻撃被害、前年の2倍に 1カ月100件超 専門家「年末以降…](https://www.youtube.com/watch?v=jw51vJwjgw4) (247回視聴)
+1. [万里長城でカウントダウン 真夜中の城壁ライトアップで神秘的な年明け…](https://www.youtube.com/watch?v=9-UrHrjehVU) (728回視聴)
+2. [高市総理 能登半島地震の追悼式を欠席「宮中行事後に移動しても間に合…](https://www.youtube.com/watch?v=qRDQBg2Pcrk) (再生回数不明)
+3. [横浜市南区で住宅火災 3人死亡 京急本線弘明寺駅近く(2027年1…](https://www.youtube.com/watch?v=P8JWJrMtR9c) (再生回数不明)
+4. [中国 習近平国家主席が新年の祝辞 中国経済の強靭性アピール(202…](https://www.youtube.com/watch?v=E1cpAGQiVWw) (再生回数不明)
+5. [2027年、経済界トップ3人が語る AIは？為替は？賃金は？(20…](https://www.youtube.com/watch?v=8kr4oNnBYrk) (再生回数不明)
 
 ---
 
 ### アーカイブ
 
+
+#### 2027-01
+
+- [2027-01-01](2027-01-01.html)
 
 #### 2026-12
 
