@@ -7,51 +7,75 @@ date: 2027-01-02
 
 ### はてブIT（日本市場）
 
-1. [Claude Codeと組み合わせるおすすめツール6選](https://www.docker.com/ja-jp/blog/best-tools-claude-code/) (356 users)
-2. [AI時代の生存戦略ではなく、妖怪化しない戦略｜a null](https://note.com/goroman/n/n6716ea83390b) (149 users)
-3. [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae) (135 users)
-4. [普段使ってる開発環境 2027 年初](https://blog.64p.org/entry/2027/01/01/101550) (121 users)
-5. [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式…](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) (103 users)
+1. [Claude Codeと組み合わせるおすすめツール6選](https://www.docker.com/ja-jp/blog/best-tools-claude-code/) (363 users)
+2. [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae) (148 users)
+3. [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式…](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) (110 users)
+4. [たった一週間でAIだらけ50体の会社ができるまで](https://note.com/shi3zblog/n/n62d2d5989d0c) (102 users)
+5. [既存の FastAPI に2行足すだけで MCP サーバーが作れる…](https://dev.classmethod.jp/articles/fastapi-official-mcp-server/) (78 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【速報】『Grok 5』が登場！Opus 5.6にも勝利多数！で価…](https://www.youtube.com/watch?v=BqM4Fpx9XkU) (再生回数不明)
+1. [【速報】『Grok 5』が登場！Opus 5.6にも勝利多数！で価…](https://www.youtube.com/watch?v=BqM4Fpx9XkU) (13:14・7,675回視聴)
+
+### AGIピル（24時間以内・全投稿）
+
+1. [宇宙を巻き戻しても、同じ未来とは限らない！？ AIが証明か](https://www.youtube.com/watch?v=89W31JtihW4) (13:00・1,501回視聴)
+2. [AIロボットの大量導入は、みんなが思うよりずっと早く来る](https://www.youtube.com/watch?v=XDhhkt8wziU) (17:53・6.4万回視聴)
+
+### IT技術屋のボヤキ（24時間以内・全投稿）
+
+1. [なぜエンジニアは、会議で「分かりません」と言えないのか](https://www.youtube.com/watch?v=2hZNqIHwaSE) (8:32・5,055回視聴)
+2. [2027年、エンジニアがもう追いかけなくていい技術](https://www.youtube.com/watch?v=QG43Dn4F_fw) (8:09・3.8万回視聴)
+3. [何も起きなかった2000年問題。エンジニアは何もしなくてよかったの…](https://www.youtube.com/watch?v=KcvRsEIND18) (8:46・6,518回視聴)
+
+### ムーザルちゃんねる（24時間以内・全投稿）
+
+1. [#76 AIにコードを任せて、愛用のエディターを手放した2026年…](https://www.youtube.com/watch?v=0vDia7TYQsU) (1:14:14・1.8万回視聴)
+
+### パソコン博士TAIKI（24時間以内・全投稿）
+
+- 24時間以内の投稿なし
+
+### レバニキ（24時間以内・全投稿）
+
+1. [キューバ攻撃: だからボコした。トラ会見。](https://www.youtube.com/watch?v=qfYVr3jBDjo) (13:33・4.9万回視聴)
+2. [2027年 暗号資産 AI・量子の脅威は関係ないFRBのハト派シフ…](https://www.youtube.com/watch?v=d9dljqIgTyk) (10:01・2.6万回視聴)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
-1. 2027
-2. 正月
+1. 正月
+2. 2027
 3. 攻撃
 4. イラン
-5. 2026
+5. トランプ
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (32件)
-2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (24件)
+1. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (27件)
+2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (26件)
 3. [鹿島(1812)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=1812) (17件)
-4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (16件)
+4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (13件)
 5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (12件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【米国株】年末の反発は年明けも続く？1月効果と注目銘柄](https://www.youtube.com/watch?v=bsHnIoQkTQk) (再生回数不明)
+1. [【米国株】年末の反発は年明けも続く？1月効果と注目銘柄](https://www.youtube.com/watch?v=bsHnIoQkTQk) (8:03)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [愛子さま次の外国訪問は？両陛下のブラジルが“懸案”？なぜ一家そろわ…](https://www.youtube.com/watch?v=C4_oTCcR_UE) (25万回視聴)
-2. [トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か](https://www.youtube.com/watch?v=TYDm-2Fv-pQ) (7.6万回視聴)
-3. [新成人110万人 少子化続く](https://www.youtube.com/watch?v=lwZ9A4aL8cA) (7万回視聴)
-4. [警報級の大雪に注意](https://www.youtube.com/watch?v=f4hw4N5IRMc) (5.6万回視聴)
-5. [キューバの無人機「米本土へ到達不可能」とCIA分析か](https://www.youtube.com/watch?v=rfhf67ufia4) (5.5万回視聴)
+1. [アメリカで中国車禁止法が成立](https://www.youtube.com/watch?v=2MafU-rugio) (1:00・139万回視聴)
+2. [AIはどこまで人間を超えるのか？シンギュラリティの現在地とAIがA…](https://www.youtube.com/watch?v=9gnsH1OKk7I) (28:04・39万回視聴)
+3. [国交省大雪で緊急会見](https://www.youtube.com/watch?v=EHjEXfrQJYY) (1:07・30万回視聴)
+4. [愛子さま次の外国訪問は？両陛下のブラジルが“懸案”？なぜ一家そろわ…](https://www.youtube.com/watch?v=C4_oTCcR_UE) (4:35・26万回視聴)
+5. [国家も個人も標的に…AIで変わるサイバー戦争 人類はAIを制御でき…](https://www.youtube.com/watch?v=Wb5zHm7ocp4) (24:17・23万回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [イラン軍が反撃開始を発表 「過去の経験から学ばず」と米・イスラエル…](https://www.youtube.com/watch?v=BKezwQlGENc) (再生回数不明)
-2. [トランプ氏 イランへの大規模攻撃を発表 イランが報復すればインフラ…](https://www.youtube.com/watch?v=pB7xfKc4_Wk) (再生回数不明)
-3. [【速報】イスラエル軍が声明 米軍とともにイラン全土の軍事関連施設を…](https://www.youtube.com/watch?v=tGyL00NNlB4) (再生回数不明)
-4. [米イスラエルがイランに大規模攻撃 最高指導者モジタバ師暗殺計画も……](https://www.youtube.com/watch?v=W7WOplpC0V8) (再生回数不明)
-5. [キューバ系住民の米国が年越し 追加攻撃への期待と不安(2027年1…](https://www.youtube.com/watch?v=9-XjVAz99a8) (再生回数不明)
+1. [米イスラエルがイランに大規模攻撃 最高指導者モジタバ師暗殺計画も……](https://www.youtube.com/watch?v=W7WOplpC0V8) (1:35・9.3万回視聴)
+2. [日本海側は大雪に警戒 北海道で数年に一度の猛吹雪の恐れ(2027年…](https://www.youtube.com/watch?v=Hiq38guSLj0) (1:47・8.8万回視聴)
+3. [【速報】渋谷の貴金属買い取り店に強盗 被害額は“1000万円”(2…](https://www.youtube.com/watch?v=tpZSc7vE-bY) (1:20・8.7万回視聴)
+4. [渋谷でネックレスなど“1000万円”被害 わずか30秒で…犯行の瞬…](https://www.youtube.com/watch?v=I0fB1saeLR0) (1:42・6.9万回視聴)
+5. [「新春スケッチ」それぞれの年越し 2027年への思い(2027年1…](https://www.youtube.com/watch?v=DDH-aYzsDQw) (7:23・6.5万回視聴)
 
 ---
 
