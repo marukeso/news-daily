@@ -1,58 +1,57 @@
 ---
-title: "2027-01-01"
-date: 2027-01-01
+title: "2027-01-02"
+date: 2027-01-02
 ---
 
-## 2027-01-01
+## 2027-01-02
 
 ### はてブIT（日本市場）
 
-1. [GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/) (231 users)
-2. [はてなスターランキング2026](https://www.yutorism.jp/entry/HatenaStarRanking2026) (191 users)
-3. [2027年からエンジニアは不要になるので、ビジネスサイドに移動する…](https://note.com/teba_eleven/n/n33d4e23ac125) (164 users)
-4. [2026年 俺が愛した本たち 非技術書編](https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145) (141 users)
-5. [Claude Codeを取り上げられたので、M365 Copilo…](https://qiita.com/_nambu_/items/eeb2adb746e14eff8271) (128 users)
+1. [Claude Codeと組み合わせるおすすめツール6選](https://www.docker.com/ja-jp/blog/best-tools-claude-code/) (356 users)
+2. [AI時代の生存戦略ではなく、妖怪化しない戦略｜a null](https://note.com/goroman/n/n6716ea83390b) (149 users)
+3. [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae) (135 users)
+4. [普段使ってる開発環境 2027 年初](https://blog.64p.org/entry/2027/01/01/101550) (121 users)
+5. [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式…](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) (103 users)
 
 ### AIまさおう（24時間以内・全投稿）
 
-1. [【2026年AI総まとめ】この1年はハーネスとFable、Comp…](https://www.youtube.com/watch?v=Gr4Vkuq4XKc) (4482回視聴)
+1. [【速報】『Grok 5』が登場！Opus 5.6にも勝利多数！で価…](https://www.youtube.com/watch?v=BqM4Fpx9XkU) (再生回数不明)
 
 ### チャートなび 急上昇ワード（24時間・注目度順）
 
 1. 2027
-2. 年越し
-3. 2026
-4. 紅白
-5. お迎え
+2. 正月
+3. 攻撃
+4. イラン
+5. 2026
 
 ### チャートなび 話題の銘柄ランキング（24時間）
 
-1. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (34件)
-2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (32件)
-3. [クレディセゾン(8253)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=8253) (25件)
-4. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (13件)
-5. [ジーエヌアイグループ(2160)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=2160) (11件)
+1. [クリップコーポレーション(4705)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4705) (32件)
+2. [キオクシアホールディングス(285A)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=285A) (24件)
+3. [鹿島(1812)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=1812) (17件)
+4. [ｎｏｔｅ(5243)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=5243) (16件)
+5. [楽天グループ(4755)](https://stocks.finance.yahoo.co.jp/stocks/detail/?code=4755) (12件)
 
 ### ニュースアーカイブ（24時間以内・全投稿）
 
-1. [【米国株 12/31】アンソロピックのClaudeが予測する202…](https://www.youtube.com/watch?v=R6Lo2U_dAto) (再生回数不明)
-2. [【米国株】IONQ・RGTI量子株の反発と半導体リスク](https://www.youtube.com/watch?v=wIUNTNtK0pk) (1484回視聴)
+1. [【米国株】年末の反発は年明けも続く？1月効果と注目銘柄](https://www.youtube.com/watch?v=bsHnIoQkTQk) (再生回数不明)
 
 ### テレ東ビズ（24時間以内・再生回数順）
 
-1. [サラリーマン社長が一社員だった頃の涙と後悔/Meiji Seika…](https://www.youtube.com/watch?v=sSOExOIbUNI) (2.6万回視聴)
-2. [新成人110万人 少子化続く](https://www.youtube.com/watch?v=lwZ9A4aL8cA) (再生回数不明)
-3. [トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か](https://www.youtube.com/watch?v=TYDm-2Fv-pQ) (再生回数不明)
-4. [キューバの無人機「米本土へ到達不可能」とCIA分析か](https://www.youtube.com/watch?v=rfhf67ufia4) (再生回数不明)
-5. [警報級の大雪に注意](https://www.youtube.com/watch?v=f4hw4N5IRMc) (再生回数不明)
+1. [愛子さま次の外国訪問は？両陛下のブラジルが“懸案”？なぜ一家そろわ…](https://www.youtube.com/watch?v=C4_oTCcR_UE) (25万回視聴)
+2. [トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か](https://www.youtube.com/watch?v=TYDm-2Fv-pQ) (7.6万回視聴)
+3. [新成人110万人 少子化続く](https://www.youtube.com/watch?v=lwZ9A4aL8cA) (7万回視聴)
+4. [警報級の大雪に注意](https://www.youtube.com/watch?v=f4hw4N5IRMc) (5.6万回視聴)
+5. [キューバの無人機「米本土へ到達不可能」とCIA分析か](https://www.youtube.com/watch?v=rfhf67ufia4) (5.5万回視聴)
 
 ### ANNニュース（24時間以内・再生回数順）
 
-1. [万里長城でカウントダウン 真夜中の城壁ライトアップで神秘的な年明け…](https://www.youtube.com/watch?v=9-UrHrjehVU) (728回視聴)
-2. [高市総理 能登半島地震の追悼式を欠席「宮中行事後に移動しても間に合…](https://www.youtube.com/watch?v=qRDQBg2Pcrk) (再生回数不明)
-3. [横浜市南区で住宅火災 3人死亡 京急本線弘明寺駅近く(2027年1…](https://www.youtube.com/watch?v=P8JWJrMtR9c) (再生回数不明)
-4. [中国 習近平国家主席が新年の祝辞 中国経済の強靭性アピール(202…](https://www.youtube.com/watch?v=E1cpAGQiVWw) (再生回数不明)
-5. [2027年、経済界トップ3人が語る AIは？為替は？賃金は？(20…](https://www.youtube.com/watch?v=8kr4oNnBYrk) (再生回数不明)
+1. [イラン軍が反撃開始を発表 「過去の経験から学ばず」と米・イスラエル…](https://www.youtube.com/watch?v=BKezwQlGENc) (再生回数不明)
+2. [トランプ氏 イランへの大規模攻撃を発表 イランが報復すればインフラ…](https://www.youtube.com/watch?v=pB7xfKc4_Wk) (再生回数不明)
+3. [【速報】イスラエル軍が声明 米軍とともにイラン全土の軍事関連施設を…](https://www.youtube.com/watch?v=tGyL00NNlB4) (再生回数不明)
+4. [米イスラエルがイランに大規模攻撃 最高指導者モジタバ師暗殺計画も……](https://www.youtube.com/watch?v=W7WOplpC0V8) (再生回数不明)
+5. [キューバ系住民の米国が年越し 追加攻撃への期待と不安(2027年1…](https://www.youtube.com/watch?v=9-XjVAz99a8) (再生回数不明)
 
 ---
 
@@ -61,6 +60,7 @@ date: 2027-01-01
 
 #### 2027-01
 
+- [2027-01-02](2027-01-02.html)
 - [2027-01-01](2027-01-01.html)
 
 #### 2026-12
