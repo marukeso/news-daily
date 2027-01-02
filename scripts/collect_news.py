@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import re, json, html, time
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -17,8 +18,16 @@ YT_HEADERS = {
 YOUTUBE_RETRY_PER_CHANNEL = 3
 YOUTUBE_RETRY_SLEEP_SEC = 1.5
 
-YOUTUBE_CHANNELS = [
+TECH_CHANNELS = [
     ('AIまさおう（24時間以内・全投稿）', 'https://www.youtube.com/@ai_masaou/videos', 50, 'recent'),
+    ('AGIピル（24時間以内・全投稿）', 'https://www.youtube.com/@agipill_jp/videos', 50, 'recent'),
+    ('IT技術屋のボヤキ（24時間以内・全投稿）', f"https://www.youtube.com/@{quote('IT技術屋のボヤキ')}/videos", 50, 'recent'),
+    ('ムーザルちゃんねる（24時間以内・全投稿）', 'https://www.youtube.com/@moozaru/videos', 50, 'recent'),
+    ('パソコン博士TAIKI（24時間以内・全投稿）', 'https://www.youtube.com/@taiki007/videos', 50, 'recent'),
+    ('レバニキ（24時間以内・全投稿）', 'https://www.youtube.com/@levniki/videos', 50, 'recent'),
+]
+
+NEWS_CHANNELS = [
     ('ニュースアーカイブ（24時間以内・全投稿）', 'https://www.youtube.com/@user-usnewsarchives/videos', 50, 'recent'),
     ('テレ東ビズ（24時間以内・再生回数順）', 'https://www.youtube.com/@tvtokyobiz/videos', 5, 'views'),
     ('ANNニュース（24時間以内・再生回数順）', 'https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ/videos', 5, 'views'),
@@ -281,7 +290,7 @@ def get_youtube_section(url, limit, order_mode, title_keyword=None):
 
 def collect_youtube_sections():
     out = {}
-    for channel in YOUTUBE_CHANNELS:
+    for channel in TECH_CHANNELS + NEWS_CHANNELS:
         if len(channel) == 4:
             name, url, limit, order_mode = channel
             title_keyword = None
@@ -339,6 +348,19 @@ def build_index():
     (OUT_DIR / 'index.md').write_text('\n'.join(out) + '\n')
 
 
+def append_youtube_sections(lines, youtube, channels):
+    for heading, *_ in channels:
+        lines.append(f'### {heading}')
+        lines.append('')
+        section = youtube[heading]
+        if section['status'] != 'ok':
+            lines.append(f"- {section['note']}")
+        else:
+            for i, (title, url, view) in enumerate(section['items'], 1):
+                lines.append(f'{i}. [{title}]({url}) ({view})')
+        lines.append('')
+
+
 def main():
     today = datetime.now(JST).strftime('%Y-%m-%d')
     hatena = get_hatena()
@@ -354,16 +376,7 @@ def main():
     for i, (title, url, users) in enumerate(hatena, 1):
         lines.append(f'{i}. [{title}]({url}) ({users} users)')
     lines.append('')
-    for heading in ['AIまさおう（24時間以内・全投稿）']:
-        lines.append(f'### {heading}')
-        lines.append('')
-        section = youtube[heading]
-        if section['status'] != 'ok':
-            lines.append(f"- {section['note']}")
-        else:
-            for i, (title, url, view) in enumerate(section['items'], 1):
-                lines.append(f'{i}. [{title}]({url}) ({view})')
-        lines.append('')
+    append_youtube_sections(lines, youtube, TECH_CHANNELS)
     lines.append('### チャートなび 急上昇ワード（24時間・注目度順）')
     lines.append('')
     for i, w in enumerate(chart_words, 1):
@@ -375,16 +388,7 @@ def main():
         yurl = f'https://stocks.finance.yahoo.co.jp/stocks/detail/?code={code}'
         lines.append(f'{rank}. [{name}({code})]({yurl}) ({count}件)')
     lines.append('')
-    for heading in ['ニュースアーカイブ（24時間以内・全投稿）', 'テレ東ビズ（24時間以内・再生回数順）', 'ANNニュース（24時間以内・再生回数順）']:
-        lines.append(f'### {heading}')
-        lines.append('')
-        section = youtube[heading]
-        if section['status'] != 'ok':
-            lines.append(f"- {section['note']}")
-        else:
-            for i, (title, url, view) in enumerate(section['items'], 1):
-                lines.append(f'{i}. [{title}]({url}) ({view})')
-        lines.append('')
+    append_youtube_sections(lines, youtube, NEWS_CHANNELS)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     outpath = OUT_DIR / f'{today}.md'
