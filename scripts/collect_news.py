@@ -115,29 +115,11 @@ def parse_view_count(text):
     return int(''.join(nums) or '0')
 
 
-def fetch_watch_view_count(video_id):
-    try:
-        txt = fetch(f'https://www.youtube.com/watch?v={video_id}', YT_HEADERS)
-    except Exception:
-        return '再生回数不明', 0
-
-    patterns = [
-        r'"viewCount":"(\d+)"',
-        r'"shortViewCount":\{"simpleText":"([^"]+)"',
-        r'"viewCountText":\{"simpleText":"([^"]+)"',
-    ]
-    for pat in patterns:
-        m = re.search(pat, txt)
-        if not m:
-            continue
-        raw = m.group(1)
-        if pat == patterns[0]:
-            n = int(raw)
-            return f'{n}回視聴', n
-        n = parse_view_count(raw)
-        if n > 0:
-            return raw, n
-    return '再生回数不明', 0
+def video_duration(labels):
+    for label in labels:
+        if re.fullmatch(r'(?:\d+:)?\d+:[0-5]\d', label or ''):
+            return label
+    return ''
 
 
 def pick_video_tab(data):
@@ -159,13 +141,18 @@ def parse_video_renderer(vr):
     title = vr.get('title', {}).get('runs', [{}])[0].get('text', '')
     video_id = vr.get('videoId', '')
     published = vr.get('publishedTimeText', {}).get('simpleText', '')
-    views = vr.get('viewCountText', {}).get('simpleText', '') or vr.get('shortViewCountText', {}).get('simpleText', '') or '再生回数不明'
+    views = vr.get('viewCountText', {}).get('simpleText', '') or vr.get('shortViewCountText', {}).get('simpleText', '') or ''
+    labels = [vr.get('lengthText', {}).get('simpleText', '')]
+    for overlay in vr.get('thumbnailOverlays', []):
+        status = overlay.get('thumbnailOverlayTimeStatusRenderer', {})
+        labels.append(status.get('text', {}).get('simpleText', ''))
     minutes = parse_relative_minutes(published)
     if not title or not video_id or minutes is None or minutes > 24 * 60:
         return None
     return {
         'title': trunc(title),
         'url': f'https://www.youtube.com/watch?v={video_id}',
+        'duration': video_duration(labels),
         'views': views,
         'view_num': parse_view_count(views),
         'minutes': minutes,
@@ -177,16 +164,26 @@ def parse_lockup_view_model(vm):
     title = meta.get('title', {}).get('content', '')
     rows = meta.get('metadata', {}).get('contentMetadataViewModel', {}).get('metadataRows', [])
     published = ''
-    views = '再生回数不明'
+    thumbnail = vm.get('contentImage', {}).get('thumbnailViewModel', {})
+    labels = [
+        badge.get('thumbnailBadgeViewModel', {}).get('text', '')
+        for overlay in thumbnail.get('overlays', [])
+        for badge in overlay.get('thumbnailBottomOverlayViewModel', {}).get('badges', [])
+    ]
+    views = ''
     for row in rows:
         for part in row.get('metadataParts', []):
             text = part.get('text', {}).get('content', '')
-            if not text:
-                continue
+            label = part.get('accessibilityLabel', '')
+            if not views:
+                if '回視聴' in label:
+                    views = label
+                elif '回視聴' in text:
+                    views = text
+                elif part.get('leadingIcon', {}).get('name') == 'PLAY_ARROW_OUTLINED' and re.fullmatch(r'[\d,]+(?:\.\d+)?[千億万]?', text):
+                    views = f'{text}回視聴'
             if ('分前' in text or '時間前' in text or '日前' in text) and not published:
                 published = text
-            if '視聴' in text and views == '再生回数不明':
-                views = text
     if not published:
         label = vm.get('rendererContext', {}).get('accessibilityContext', {}).get('label', '')
         m = re.search(r'(\d+\s*分前|\d+\s*時間前|\d+\s*日前)', label)
@@ -199,6 +196,7 @@ def parse_lockup_view_model(vm):
     return {
         'title': trunc(title),
         'url': f'https://www.youtube.com/watch?v={video_id}',
+        'duration': video_duration(labels),
         'views': views,
         'view_num': parse_view_count(views),
         'minutes': minutes,
@@ -228,22 +226,12 @@ def parse_youtube_items(url):
     return items
 
 
-def enrich_views(items, max_fetch):
-    for item in items[:max_fetch]:
-        video_id = item['url'].split('v=')[-1]
-        view_text, view_num = fetch_watch_view_count(video_id)
-        if view_num > 0:
-            item['views'] = view_text
-            item['view_num'] = view_num
-    return items
-
-
 def normalize_youtube_items(items, order_mode, limit):
     if order_mode == 'views':
         items.sort(key=lambda x: x['view_num'], reverse=True)
     else:
         items.sort(key=lambda x: x['minutes'])
-    return [(x['title'], x['url'], x['views']) for x in items[:limit]]
+    return items[:limit]
 
 
 def get_youtube_section(url, limit, order_mode, title_keyword=None):
@@ -259,11 +247,6 @@ def get_youtube_section(url, limit, order_mode, title_keyword=None):
             last_error = e
         if title_keyword:
             items = [item for item in items if title_keyword in item['title']]
-        if order_mode == 'views':
-            items = enrich_views(items, max(limit * 3, 10))
-        elif order_mode == 'recent':
-            unknowns = [item for item in items if item['views'] == '再生回数不明']
-            enrich_views(unknowns, min(5, len(unknowns)))
         if len(items) > len(best):
             best = items
         if len(best) >= limit:
@@ -356,8 +339,10 @@ def append_youtube_sections(lines, youtube, channels):
         if section['status'] != 'ok':
             lines.append(f"- {section['note']}")
         else:
-            for i, (title, url, view) in enumerate(section['items'], 1):
-                lines.append(f'{i}. [{title}]({url}) ({view})')
+            for i, item in enumerate(section['items'], 1):
+                details = '・'.join(filter(None, [item['duration'], item['views']]))
+                suffix = f' ({details})' if details else ''
+                lines.append(f"{i}. [{item['title']}]({item['url']}){suffix}")
         lines.append('')
 
 
